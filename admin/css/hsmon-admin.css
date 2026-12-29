@@ -1,0 +1,2129 @@
+/*
+ * Hera Site Monitor screens. Severity colours follow the WordPress 7.0 notice
+ * palette; buttons and the current page of a list use the HeraPress purple.
+ * States are words on a tinted label, never an icon alone.
+ */
+.hsmon-wrap {
+	--hsmon-accent: var(--wp-admin-theme-color, #3858e9);
+	--hsmon-critical: #cc1818;
+	--hsmon-critical-bg: #fcf0f0;
+	--hsmon-warning: #f0b849;
+	--hsmon-warning-text: #8a5a00;
+	--hsmon-warning-bg: #fef8ee;
+	--hsmon-ok: #4ab866;
+	--hsmon-ok-text: #1f7a3d;
+	--hsmon-ok-bg: #eff9f1;
+	--hsmon-info-text: #2145c4;
+	--hsmon-info-bg: #eef2fd;
+	--hsmon-line: #dcdcde;
+	--hsmon-soft: #f0f0f1;
+	--hsmon-text: #1e1e1e;
+	--hsmon-sub: #50575e;
+	/* WordPress's own secondary grey: 5.15:1 on striped table rows, where #757575 was 4.29:1. */
+	--hsmon-faint: #646970;
+	--hsmon-brand: #6c2cf8;
+	--hsmon-brand-dark: #5a1fe0;
+	--hsmon-brand-text: #4a1bb0;
+	--hsmon-brand-bg: #f4effe;
+	max-width: 100%;
+}
+
+/* Buttons: the main action filled in the HeraPress purple, the others outlined in it. */
+.wp-core-ui .hsmon-wrap .button-primary {
+	background: var(--hsmon-brand);
+	border-color: var(--hsmon-brand);
+	color: #fff;
+	text-shadow: none;
+}
+
+.wp-core-ui .hsmon-wrap .button-primary:hover,
+.wp-core-ui .hsmon-wrap .button-primary:focus {
+	background: var(--hsmon-brand-dark);
+	border-color: var(--hsmon-brand-dark);
+	color: #fff;
+}
+
+.wp-core-ui .hsmon-wrap .button:not(.button-primary):not(.hsmon-danger__button) {
+	background: #fff;
+	border-color: var(--hsmon-brand);
+	color: var(--hsmon-brand-text);
+}
+
+.wp-core-ui .hsmon-wrap .button:not(.button-primary):not(.hsmon-danger__button):hover,
+.wp-core-ui .hsmon-wrap .button:not(.button-primary):not(.hsmon-danger__button):focus {
+	background: var(--hsmon-brand-bg);
+	border-color: var(--hsmon-brand-dark);
+	color: var(--hsmon-brand-text);
+}
+
+.wp-core-ui .hsmon-wrap .button:focus {
+	box-shadow: 0 0 0 1px #fff, 0 0 0 3px var(--hsmon-brand);
+	outline: 2px solid transparent;
+}
+
+/* WordPress gives .button a display that would otherwise show a hidden one. */
+.hsmon-wrap [hidden] {
+	display: none !important;
+}
+
+/* Labels: a state in words on a tinted background. */
+.hsmon-label {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 4px;
+	background: var(--hsmon-soft);
+	color: var(--hsmon-sub);
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 18px;
+	white-space: nowrap;
+}
+
+.hsmon-label--lg {
+	padding: 3px 10px;
+	font-size: 13px;
+}
+
+.hsmon-label--critical {
+	background: var(--hsmon-critical-bg);
+	color: var(--hsmon-critical);
+}
+
+.hsmon-label--warning {
+	background: var(--hsmon-warning-bg);
+	color: var(--hsmon-warning-text);
+}
+
+.hsmon-label--ok {
+	background: var(--hsmon-ok-bg);
+	color: var(--hsmon-ok-text);
+}
+
+.hsmon-label--notice {
+	background: var(--hsmon-info-bg);
+	color: var(--hsmon-info-text);
+}
+
+/* Header and tabs */
+.hsmon-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 14px;
+	margin: 12px 0 4px;
+}
+
+.hsmon-head h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 23px;
+	line-height: 1.3;
+}
+
+/* The Hera mark, a glyph of the font hsmon-menu.css loads. */
+.hsmon-mark {
+	flex: none;
+	color: var(--hsmon-brand);
+	font-size: 26px;
+	line-height: 1;
+}
+
+.hsmon-mark::before {
+	content: "\e686";
+	font-family: "hera-icon";
+	font-style: normal;
+	font-weight: normal;
+	speak: never;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.hsmon-mark--small {
+	margin-right: 6px;
+	font-size: 15px;
+}
+
+.hsmon-head__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 14px;
+	margin-left: auto;
+}
+
+.hsmon-head__actions form {
+	margin: 0;
+}
+
+.hsmon-head__actions .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+/*
+ * Core, and plugins such as Elementor, give a dashicon inside .button a line
+ * height that pushes the glyph down. Five classes outrank Elementor's
+ * [class*="branch-7"].wp-core-ui .button .dashicons, and flex centres the glyph
+ * whatever line height remains.
+ */
+.wp-core-ui .hsmon-wrap .hsmon-head__actions .button .dashicons {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 16px;
+	height: 16px;
+	margin-left: -2px;
+	color: inherit;
+	font-size: 16px;
+	line-height: 1;
+}
+
+.wp-core-ui .hsmon-wrap .hsmon-head__actions .button .dashicons::before {
+	line-height: 1;
+}
+
+.hsmon-tabs {
+	margin-bottom: 16px;
+}
+
+/* Verdict */
+.hsmon-verdict {
+	margin: 0 0 16px;
+	padding: 14px 18px;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-left: 4px solid var(--hsmon-ok);
+	border-radius: 4px;
+}
+
+.hsmon-verdict--critical {
+	border-left-color: var(--hsmon-critical);
+}
+
+.hsmon-verdict--warning {
+	border-left-color: var(--hsmon-warning);
+}
+
+.hsmon-verdict--neutral {
+	border-left-color: var(--hsmon-faint);
+}
+
+.hsmon-verdict__say {
+	margin: 0 0 6px;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.45;
+	color: var(--hsmon-text);
+}
+
+.hsmon-rhythm {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 18px;
+	margin: 0;
+	color: var(--hsmon-sub);
+}
+
+.hsmon-wrap > .hsmon-rhythm {
+	margin: 0 0 16px;
+}
+
+.hsmon-waiting {
+	font-style: italic;
+}
+
+.hsmon-busy {
+	margin-right: 8px;
+	color: var(--hsmon-sub);
+	font-style: italic;
+}
+
+.hsmon-busy:empty {
+	display: none;
+}
+
+/* The overview grid: tiles three across, then the problems two tiles wide and the HeraPress card one. */
+.hsmon-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 16px;
+}
+
+.hsmon-grid__wide,
+.hsmon-grid__side {
+	align-self: start;
+	min-width: 0;
+}
+
+/* Tiles */
+.hsmon-tile {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	min-width: 0;
+	padding: 14px 16px;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 4px;
+}
+
+.hsmon-tile--off {
+	background: #fafafa;
+	border-style: dashed;
+}
+
+/* HeraPress's last copy, shown in grey while it is not current. */
+.hsmon-tile--stale .hsmon-tile__value {
+	color: var(--hsmon-sub);
+}
+
+.hsmon-tile__top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.hsmon-tile__title {
+	font-weight: 600;
+	color: var(--hsmon-sub);
+}
+
+.hsmon-tile__value {
+	font-size: 19px;
+	font-weight: 600;
+	line-height: 1.35;
+	color: var(--hsmon-text);
+	font-variant-numeric: tabular-nums;
+}
+
+.hsmon-tile__note {
+	margin: 0;
+	color: var(--hsmon-sub);
+}
+
+.hsmon-tile__link {
+	align-self: flex-start;
+}
+
+.hsmon-tile .hsmon-tile__link {
+	margin-top: auto;
+}
+
+.hsmon-tile__extra {
+	margin: auto 0 0;
+	padding-top: 6px;
+	border-top: 1px solid var(--hsmon-soft);
+	color: var(--hsmon-faint);
+	font-size: 12px;
+}
+
+.hsmon-bars {
+	display: flex;
+	align-items: flex-end;
+	gap: 3px;
+	height: 26px;
+	margin-top: 4px;
+}
+
+.hsmon-bars i {
+	display: block;
+	width: 8px;
+	border-radius: 1px;
+	background: #c3c4c7;
+}
+
+.hsmon-bars i.is-set {
+	background: var(--hsmon-warning);
+}
+
+.hsmon-tile--critical .hsmon-bars i.is-set {
+	background: var(--hsmon-critical);
+}
+
+/* Panels, views and pages of a list */
+.hsmon-panel {
+	min-width: 0;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 4px;
+}
+
+.hsmon-panel__head {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 16px;
+	border-bottom: 1px solid var(--hsmon-line);
+}
+
+.hsmon-panel__head h2 {
+	margin: 0;
+	font-size: 14px;
+}
+
+.hsmon-panel__meta {
+	margin-left: auto;
+}
+
+.hsmon-views {
+	float: none;
+	display: block;
+	margin: 0;
+	padding: 10px 16px;
+}
+
+.hsmon-empty {
+	margin: 0;
+	padding: 16px;
+	color: var(--hsmon-sub);
+}
+
+.hsmon-faint {
+	color: var(--hsmon-faint);
+}
+
+.hsmon-nowrap {
+	white-space: nowrap;
+}
+
+.hsmon-pager {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px 16px;
+	padding: 12px 16px;
+	border-top: 1px solid var(--hsmon-soft);
+	color: var(--hsmon-sub);
+}
+
+.hsmon-pager__links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px;
+}
+
+.hsmon-pager__page,
+.hsmon-pager__current {
+	min-width: 28px;
+	padding: 3px 6px;
+	border-radius: 4px;
+	text-align: center;
+	text-decoration: none;
+}
+
+.hsmon-pager__page {
+	color: var(--hsmon-brand-text);
+}
+
+.hsmon-pager__page:hover,
+.hsmon-pager__page:focus {
+	background: var(--hsmon-brand-bg);
+	color: var(--hsmon-brand-text);
+}
+
+.hsmon-pager__current {
+	background: var(--hsmon-brand);
+	color: #fff;
+	font-weight: 600;
+}
+
+/* Tables */
+.hsmon-table-wrap {
+	overflow-x: auto;
+}
+
+.hsmon-table {
+	border: 0;
+	box-shadow: none;
+}
+
+.hsmon-table thead th {
+	padding: 10px 14px;
+	border-bottom: 1px solid var(--hsmon-line);
+	color: var(--hsmon-sub);
+	font-weight: 600;
+}
+
+.hsmon-table tbody td {
+	padding: 12px 14px;
+	vertical-align: middle;
+}
+
+.hsmon-table .num {
+	text-align: right;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+
+/* Problems */
+.hsmon-problems tbody td {
+	vertical-align: top;
+	border-top: 1px solid var(--hsmon-soft);
+}
+
+.hsmon-col-severity,
+.hsmon-col-actions {
+	width: 1%;
+	white-space: nowrap;
+}
+
+.hsmon-table .hsmon-col-actions {
+	text-align: right;
+}
+
+.hsmon-problem__title {
+	display: block;
+	color: var(--hsmon-text);
+	font-size: 14px;
+	line-height: 1.4;
+	overflow-wrap: anywhere;
+}
+
+.hsmon-problem__meta {
+	display: block;
+	margin-top: 2px;
+	color: var(--hsmon-sub);
+	font-size: 12px;
+}
+
+.hsmon-cause {
+	display: block;
+	margin-top: 6px;
+	color: var(--hsmon-brand-text);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.hsmon-quiet {
+	display: block;
+	margin-top: 6px;
+	color: var(--hsmon-sub);
+	font-size: 12px;
+}
+
+.hsmon-more {
+	margin-top: 6px;
+}
+
+.hsmon-more summary {
+	display: inline-block;
+	color: var(--hsmon-brand-text);
+	font-size: 12px;
+	cursor: pointer;
+	list-style: none;
+	text-decoration: underline;
+}
+
+.hsmon-more summary::-webkit-details-marker,
+.hsmon-menu summary::-webkit-details-marker {
+	display: none;
+}
+
+.hsmon-more p {
+	max-width: 80ch;
+	margin: 6px 0 0;
+	color: var(--hsmon-sub);
+	overflow-wrap: anywhere;
+}
+
+.hsmon-more .hsmon-message {
+	color: var(--hsmon-text);
+}
+
+.hsmon-location {
+	font-family: Menlo, Consolas, Monaco, monospace;
+	font-size: 12px;
+}
+
+.hsmon-menu {
+	position: relative;
+	display: inline-block;
+}
+
+.hsmon-menu summary {
+	list-style: none;
+}
+
+.hsmon-menu summary::after {
+	content: "";
+	display: inline-block;
+	width: 5px;
+	height: 5px;
+	margin-left: 7px;
+	border-right: 1.5px solid currentColor;
+	border-bottom: 1.5px solid currentColor;
+	transform: translateY(-2px) rotate(45deg);
+}
+
+.hsmon-menu__list {
+	position: absolute;
+	z-index: 20;
+	top: calc(100% + 4px);
+	right: 0;
+	display: grid;
+	min-width: 220px;
+	padding: 4px 0;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 4px;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+	text-align: left;
+}
+
+.hsmon-menu__list form {
+	margin: 0;
+}
+
+.hsmon-menu__item {
+	display: block;
+	width: 100%;
+	padding: 8px 14px;
+	border: 0;
+	background: none;
+	color: var(--hsmon-text);
+	font: inherit;
+	text-align: left;
+	text-decoration: none;
+	white-space: nowrap;
+	cursor: pointer;
+}
+
+.hsmon-menu__item:hover,
+.hsmon-menu__item:focus {
+	background: var(--hsmon-brand-bg);
+	color: var(--hsmon-brand-text);
+	outline: 0;
+}
+
+/* The link item keeps WordPress's own focus ring; the two buttons get this one. */
+.hsmon-menu__list button.hsmon-menu__item:focus-visible {
+	outline: 2px solid var(--hsmon-brand);
+	outline-offset: -2px;
+}
+
+/* Page checks */
+.hsmon-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.hsmon-stat {
+	display: grid;
+	gap: 2px;
+	padding: 12px 14px;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-top: 3px solid var(--hsmon-line);
+	border-radius: 4px;
+}
+
+.hsmon-stat--ok {
+	border-top-color: var(--hsmon-ok);
+}
+
+.hsmon-stat--critical {
+	border-top-color: var(--hsmon-critical);
+}
+
+.hsmon-stat__value {
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: var(--hsmon-text);
+	font-variant-numeric: tabular-nums;
+}
+
+.hsmon-stat__label {
+	color: var(--hsmon-sub);
+}
+
+.hsmon-found {
+	min-width: 260px;
+	color: var(--hsmon-sub);
+}
+
+.hsmon-found p {
+	margin: 0;
+}
+
+.hsmon-found p + p {
+	margin-top: 4px;
+}
+
+.hsmon-found strong {
+	color: var(--hsmon-text);
+}
+
+.hsmon-times__more {
+	display: block;
+	color: var(--hsmon-faint);
+	font-size: 12px;
+}
+
+/*
+ * A shape for each result as well as a colour: a low mark for OK, half height
+ * for a problem found, full height for broken, an outline for could not check.
+ */
+.hsmon-strip {
+	display: inline-flex;
+	align-items: flex-end;
+	gap: 2px;
+	height: 18px;
+}
+
+.hsmon-strip i,
+.hsmon-legend i {
+	display: inline-block;
+	box-sizing: border-box;
+	width: 5px;
+	height: 33%;
+	border-radius: 1px;
+	background: var(--hsmon-ok);
+}
+
+.hsmon-legend i {
+	width: 6px;
+	height: 4px;
+}
+
+.hsmon-strip .hsmon-strip__w {
+	height: 55%;
+}
+
+.hsmon-strip .hsmon-strip__x,
+.hsmon-strip .hsmon-strip__u {
+	height: 100%;
+}
+
+.hsmon-legend .hsmon-strip__w {
+	height: 7px;
+}
+
+.hsmon-legend .hsmon-strip__x,
+.hsmon-legend .hsmon-strip__u {
+	height: 12px;
+}
+
+.hsmon-strip .hsmon-strip__w,
+.hsmon-legend .hsmon-strip__w {
+	background: var(--hsmon-warning);
+}
+
+.hsmon-strip .hsmon-strip__x,
+.hsmon-legend .hsmon-strip__x {
+	background: var(--hsmon-critical);
+}
+
+.hsmon-strip .hsmon-strip__u,
+.hsmon-legend .hsmon-strip__u {
+	background: transparent;
+	box-shadow: inset 0 0 0 1px #787c82;
+}
+
+.hsmon-strip .hsmon-strip__none {
+	height: 2px;
+	background: var(--hsmon-line);
+}
+
+@media (forced-colors: active) {
+	.hsmon-strip i,
+	.hsmon-legend i {
+		forced-color-adjust: none;
+		background: CanvasText;
+	}
+
+	.hsmon-strip .hsmon-strip__u,
+	.hsmon-legend .hsmon-strip__u {
+		background: Canvas;
+		box-shadow: inset 0 0 0 1px CanvasText;
+	}
+}
+
+.hsmon-landing {
+	display: block;
+	color: var(--hsmon-faint);
+	font-size: 12px;
+}
+
+.hsmon-legend {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 16px;
+	margin: 0;
+	padding: 10px 16px 14px;
+	border-top: 1px solid var(--hsmon-soft);
+	color: var(--hsmon-sub);
+	font-size: 12px;
+}
+
+.hsmon-legend span {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* Changes: one block per change, apart from each other; the ones a problem followed tinted */
+.hsmon-log {
+	margin: 0;
+	padding: 4px 16px 16px;
+	list-style: none;
+}
+
+.hsmon-log__day {
+	margin: 18px 0 8px;
+	color: var(--hsmon-faint);
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.hsmon-log__change {
+	margin: 0 0 10px;
+	padding: 12px 14px;
+	background: #fff;
+	border: 1px solid var(--hsmon-soft);
+	border-left: 3px solid var(--hsmon-line);
+}
+
+.hsmon-change--warning {
+	background: var(--hsmon-warning-bg);
+	border-color: #f6e3bd;
+	border-left-color: var(--hsmon-warning);
+}
+
+.hsmon-change--critical {
+	background: var(--hsmon-critical-bg);
+	border-color: #f3d2d2;
+	border-left-color: var(--hsmon-critical);
+}
+
+.hsmon-change__body {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	gap: 0 12px;
+}
+
+.hsmon-change__text {
+	font-weight: 600;
+	color: var(--hsmon-text);
+	overflow-wrap: anywhere;
+}
+
+.hsmon-change__when {
+	color: var(--hsmon-sub);
+	font-size: 12px;
+	text-align: right;
+	white-space: nowrap;
+}
+
+.hsmon-ev__after {
+	display: grid;
+	grid-column: 1 / -1;
+	gap: 8px;
+	margin: 10px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.hsmon-after {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 4px 8px;
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.hsmon-after__gap {
+	font-weight: 600;
+}
+
+/* HeraPress card */
+.hsmon-hub {
+	display: grid;
+	gap: 10px;
+	padding: 14px 16px 16px;
+	border: 1px solid #d9ccfb;
+	border-radius: 6px;
+	background: linear-gradient(180deg, #faf7ff 0%, #fff 60%);
+}
+
+.hsmon-hub--on {
+	border-color: var(--hsmon-line);
+	background: #fff;
+}
+
+.hsmon-hub h2 {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.4;
+}
+
+.hsmon-hub p {
+	margin: 0;
+}
+
+.hsmon-hub__meta,
+.hsmon-hub .description {
+	color: var(--hsmon-sub);
+}
+
+.hsmon-hub__part {
+	display: grid;
+	gap: 6px;
+	padding-top: 10px;
+	border-top: 1px solid var(--hsmon-soft);
+}
+
+.hsmon-hub__part h3 {
+	margin: 0;
+	color: var(--hsmon-sub);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.hsmon-strip--days {
+	height: 14px;
+}
+
+.hsmon-strip--days i {
+	width: 18px;
+}
+
+.hsmon-shots {
+	display: grid;
+	gap: 8px;
+	margin: 0;
+}
+
+.hsmon-shot {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	margin: 0;
+}
+
+.hsmon-shot img {
+	flex: none;
+	width: 72px;
+	height: auto;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 2px;
+}
+
+.hsmon-shot > span {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 8px;
+}
+
+.hsmon-shot__note {
+	flex-basis: 100%;
+	color: var(--hsmon-sub);
+	font-size: 12px;
+}
+
+.hsmon-test-alert {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 12px;
+	margin-top: 4px;
+}
+
+.hsmon-test-alert form,
+.hsmon-test-alert p {
+	margin: 0;
+}
+
+/* What HeraPress answered, under the button, where the eye already is. */
+.hsmon-test-alert__said {
+	flex-basis: 100%;
+	padding: 6px 10px;
+	border-left: 4px solid var(--hsmon-faint);
+	border-radius: 2px;
+	color: var(--hsmon-sub);
+}
+
+.hsmon-test-alert__said--success {
+	border-left-color: var(--hsmon-ok);
+	background: var(--hsmon-ok-bg);
+	color: var(--hsmon-ok-text);
+}
+
+.hsmon-test-alert__said--warning {
+	border-left-color: var(--hsmon-warning);
+	background: var(--hsmon-warning-bg);
+	color: var(--hsmon-warning-text);
+}
+
+.hsmon-test-alert__said[hidden] {
+	display: none;
+}
+
+/*
+ * The Screenshots card under the tiles: one device at a time under a Desktop
+ * and a Mobile tab, the details on the left and the home page in a laptop or
+ * a phone frame on the right; on a narrow screen the frame comes first.
+ * Without JavaScript the tabs stay hidden and both devices show. Hovering a
+ * screen scrolls the whole page and leaving brings it back; a click holds it
+ * scrolled (aria-pressed). With reduced motion nothing moves gradually, and a
+ * click shows the end of the page at once.
+ */
+.hsmon-grid__full {
+	grid-column: 1 / -1;
+	min-width: 0;
+}
+
+.hsmon-shotcard {
+	display: flex;
+	flex-direction: column;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 4px;
+}
+
+.hsmon-shotcard__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 20px 24px 0;
+}
+
+.hsmon-shotcard__intro {
+	display: flex;
+	flex: 1 1 360px;
+	flex-direction: column;
+	gap: 6px;
+	min-width: 0;
+}
+
+.hsmon-shotcard__title {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+}
+
+.hsmon-shotcard__title h2 {
+	margin: 0;
+	font-size: 17px;
+	line-height: 1.4;
+}
+
+.hsmon-shotcard__say,
+.hsmon-shotcard__meta {
+	margin: 0;
+	color: var(--hsmon-sub);
+}
+
+.hsmon-shotcard__take {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 6px;
+}
+
+.hsmon-shotcard__take form {
+	margin: 0;
+}
+
+.hsmon-shotcard__meta {
+	font-size: 12px;
+}
+
+/* Why HeraPress refused Take new screenshots, under the button the screen comes back to. */
+.hsmon-shotcard__said {
+	max-width: 320px;
+	margin: 0;
+	padding: 6px 10px;
+	border-left: 4px solid var(--hsmon-warning);
+	border-radius: 2px;
+	background: var(--hsmon-warning-bg);
+	color: var(--hsmon-warning-text);
+}
+
+.wp-core-ui .hsmon-wrap .hsmon-shotcard .button {
+	min-height: 40px;
+	padding: 0 16px;
+	font-weight: 600;
+}
+
+/* Words for a mouse, and for a touch screen. */
+.hsmon-touch {
+	display: none;
+}
+
+@media (hover: none) {
+	.hsmon-hover {
+		display: none;
+	}
+
+	.hsmon-touch {
+		display: inline;
+	}
+}
+
+/* The device tabs, shown once JavaScript runs (WordPress swaps no-js for js on the body). */
+.hsmon-devtabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 28px;
+	padding: 8px 24px 0;
+	border-bottom: 1px solid var(--hsmon-line);
+}
+
+.no-js .hsmon-devtabs,
+.no-js .hsmon-showchange,
+.js .hsmon-devpanel__name,
+.js .hsmon-devpanel:not(.is-open) {
+	display: none;
+}
+
+.hsmon-devtab {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 48px;
+	margin: 0 0 -1px;
+	padding: 12px 4px 10px;
+	background: none;
+	border: 0;
+	border-bottom: 3px solid transparent;
+	color: var(--hsmon-sub);
+	font: inherit;
+	font-size: 14px;
+	cursor: pointer;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.hsmon-devtab:hover {
+	color: var(--hsmon-text);
+}
+
+.hsmon-devtab[aria-selected="true"] {
+	border-bottom-color: var(--hsmon-brand);
+	color: var(--hsmon-text);
+	font-weight: 600;
+}
+
+.hsmon-devtab:focus-visible,
+.hsmon-devpanel:focus-visible,
+.hsmon-showchange:focus-visible {
+	outline: 2px solid var(--hsmon-accent);
+	outline-offset: 2px;
+}
+
+.hsmon-devicon {
+	flex: none;
+}
+
+/* A tab's state, in words on a tint with a dot. */
+.hsmon-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: var(--hsmon-soft);
+	color: var(--hsmon-sub);
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.hsmon-chip__dot {
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--hsmon-faint);
+}
+
+.hsmon-chip--ok {
+	background: var(--hsmon-ok-bg);
+	color: var(--hsmon-ok-text);
+}
+
+.hsmon-chip--ok .hsmon-chip__dot {
+	background: var(--hsmon-ok);
+}
+
+.hsmon-chip--warning {
+	background: var(--hsmon-warning-bg);
+	color: var(--hsmon-warning-text);
+}
+
+.hsmon-chip--warning .hsmon-chip__dot {
+	background: var(--hsmon-warning);
+}
+
+.hsmon-chip--critical {
+	background: var(--hsmon-critical-bg);
+	color: var(--hsmon-critical);
+}
+
+.hsmon-chip--critical .hsmon-chip__dot {
+	background: var(--hsmon-critical);
+}
+
+/* One device: the details, and the frame on its grey stage. */
+.hsmon-devpanel {
+	container: hsmon-panel / inline-size;
+	padding: 24px;
+}
+
+.no-js .hsmon-devpanel + .hsmon-devpanel {
+	border-top: 1px solid var(--hsmon-soft);
+}
+
+.hsmon-devpanel__name {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 16px;
+	font-size: 14px;
+}
+
+.hsmon-devpanel__body {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.hsmon-devpanel__details {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+	min-width: 0;
+}
+
+.hsmon-devpanel__lead {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.hsmon-devpanel__lead .hsmon-label {
+	padding: 3px 10px;
+	white-space: normal;
+}
+
+.hsmon-devpanel__say {
+	margin: 0;
+	font-size: 16px;
+	line-height: 1.45;
+}
+
+.hsmon-showchange {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 40px;
+	margin: -6px 0;
+	padding: 0;
+	background: none;
+	border: 0;
+	color: #2271b1;
+	font: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.hsmon-showchange:hover {
+	color: #135e96;
+}
+
+.hsmon-showchange__icon {
+	flex: none;
+	color: var(--hsmon-critical);
+}
+
+.hsmon-devpanel__facts {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	gap: 8px 16px;
+	margin: 0;
+	padding: 14px 0;
+	border-top: 1px solid var(--hsmon-soft);
+	border-bottom: 1px solid var(--hsmon-soft);
+}
+
+.hsmon-devpanel__facts dt {
+	color: var(--hsmon-sub);
+}
+
+.hsmon-devpanel__facts dd {
+	margin: 0;
+}
+
+.hsmon-devpanel__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 18px;
+}
+
+.wp-core-ui .hsmon-wrap .hsmon-shotcard .hsmon-devpanel__main {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	line-height: 1.4;
+}
+
+.hsmon-devpanel__full,
+.hsmon-shot__link,
+.hsmon-hub__history,
+.hsmon-hub__report,
+.hsmon-hub__plans,
+.hsmon-help {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+}
+
+.hsmon-devpanel__full {
+	min-height: 40px;
+}
+
+.hsmon-newtab {
+	flex: none;
+}
+
+.hsmon-devpanel__note {
+	margin: 0;
+	color: var(--hsmon-sub);
+	font-size: 12px;
+}
+
+.hsmon-devpanel__stage {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	order: -1;
+	box-sizing: border-box;
+	min-width: 0;
+	padding: 32px 24px 28px;
+	background: #f6f7f7;
+	border-radius: 6px;
+}
+
+@container hsmon-panel (min-width: 828px) {
+	.hsmon-devpanel__body {
+		flex-direction: row;
+		align-items: stretch;
+		gap: 28px;
+	}
+
+	.hsmon-devpanel__details {
+		flex: 1 1 280px;
+		max-width: 380px;
+	}
+
+	.hsmon-devpanel__stage {
+		flex: 999 1 520px;
+		order: 0;
+		min-height: 560px;
+	}
+}
+
+.hsmon-device {
+	min-width: 0;
+	margin: 0;
+}
+
+.hsmon-device--desktop {
+	width: 100%;
+	max-width: 760px;
+}
+
+.hsmon-device--mobile {
+	--hsmon-scroll: 12s;
+	width: 280px;
+	max-width: 100%;
+}
+
+.hsmon-laptop__lid {
+	position: relative;
+	margin: 0 6%;
+	padding: 14px 14px 16px;
+	background: #1d1f22;
+	border-radius: 14px 14px 0 0;
+}
+
+/* The laptop's camera. */
+.hsmon-laptop__lid::before {
+	content: "";
+	position: absolute;
+	top: 5px;
+	left: 50%;
+	width: 5px;
+	height: 5px;
+	margin-left: -2px;
+	border-radius: 50%;
+	background: #45494f;
+}
+
+.hsmon-laptop__base {
+	position: relative;
+	height: 14px;
+	background: #c5c9cf;
+	border-radius: 0 0 16px 16px;
+}
+
+.hsmon-laptop__base::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 42%;
+	width: 16%;
+	height: 6px;
+	background: #a9afb7;
+	border-radius: 0 0 8px 8px;
+}
+
+.hsmon-phone {
+	position: relative;
+	padding: 10px;
+	background: #1d1f22;
+	border-radius: 40px;
+}
+
+/* The phone's camera, over the top of its screen. */
+.hsmon-phone::before {
+	content: "";
+	position: absolute;
+	z-index: 2;
+	top: 19px;
+	left: 35%;
+	width: 30%;
+	height: 22px;
+	border-radius: 999px;
+	background: #1d1f22;
+	pointer-events: none;
+}
+
+.hsmon-screen {
+	position: relative;
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	aspect-ratio: 1366 / 900;
+	background: #fff;
+	border: 0;
+	border-radius: 3px;
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.hsmon-device--mobile .hsmon-screen {
+	aspect-ratio: 390 / 844;
+	border-radius: 31px;
+}
+
+button.hsmon-screen {
+	cursor: pointer;
+}
+
+button.hsmon-screen:focus-visible {
+	outline: 3px solid var(--hsmon-accent);
+	outline-offset: 4px;
+}
+
+.hsmon-screen__page {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: block;
+	width: 100%;
+	transform: translateY(0);
+	transition: top 0.5s ease, transform 0.5s ease;
+}
+
+.hsmon-screen__page img {
+	display: block;
+	width: 100%;
+	max-width: none;
+	height: auto;
+}
+
+.hsmon-screen__box {
+	position: absolute;
+	box-sizing: border-box;
+	border: 2px solid var(--hsmon-critical);
+	border-radius: 6px;
+	background: rgba(204, 24, 24, 0.08);
+}
+
+.hsmon-screen__track {
+	position: absolute;
+	top: 6px;
+	right: 4px;
+	bottom: 6px;
+	width: 4px;
+	border-radius: 2px;
+	background: rgba(30, 30, 30, 0.12);
+}
+
+.hsmon-device--mobile .hsmon-screen__track {
+	top: 32px;
+	bottom: 32px;
+}
+
+.hsmon-screen__mark {
+	position: absolute;
+	right: -1px;
+	left: -1px;
+	border-radius: 2px;
+	background: var(--hsmon-critical);
+}
+
+.hsmon-screen__thumb {
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 0;
+	border-radius: 2px;
+	background: rgba(30, 30, 30, 0.55);
+	transform: translateY(0);
+	transition: top 0.5s ease, transform 0.5s ease;
+}
+
+/* Hovering works before hsmon-shots.js makes the screen a button, and without it. */
+.hsmon-screen--scroll:hover .hsmon-screen__page,
+.hsmon-screen--scroll:hover .hsmon-screen__thumb,
+button.hsmon-screen[aria-pressed="true"] .hsmon-screen__page,
+button.hsmon-screen[aria-pressed="true"] .hsmon-screen__thumb {
+	top: 100%;
+	transform: translateY(-100%);
+	transition-property: top, transform;
+	transition-duration: var(--hsmon-scroll, 8s);
+	transition-timing-function: cubic-bezier(0.42, 0, 0.58, 1);
+	transition-delay: 0.3s;
+}
+
+.hsmon-screen__hint {
+	position: absolute;
+	bottom: 12px;
+	left: 50%;
+	padding: 7px 11px;
+	border-radius: 999px;
+	background: rgba(30, 30, 30, 0.86);
+	color: #fff;
+	font-size: 12px;
+	line-height: 1;
+	white-space: nowrap;
+	transform: translateX(-50%);
+	transition: opacity 0.2s;
+	pointer-events: none;
+}
+
+.hsmon-device--mobile .hsmon-screen__hint {
+	bottom: 24px;
+}
+
+.hsmon-screen--scroll:hover .hsmon-screen__hint,
+button.hsmon-screen[aria-pressed="true"] .hsmon-screen__hint {
+	opacity: 0;
+}
+
+.hsmon-screen--empty {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 10px;
+	background: #f6f7f7;
+	color: var(--hsmon-faint);
+	font-size: 12px;
+	text-align: center;
+}
+
+/* While new screenshots are on their way. */
+.hsmon-screen.is-busy .hsmon-screen__page {
+	opacity: 0.35;
+}
+
+.hsmon-screen__busy {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
+.hsmon-screen__bar {
+	position: relative;
+	width: 120px;
+	max-width: 60%;
+	height: 4px;
+	overflow: hidden;
+	border-radius: 2px;
+	background: var(--hsmon-line);
+}
+
+.hsmon-screen__bar::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	width: 45%;
+	border-radius: 2px;
+	background: var(--hsmon-brand);
+	animation: hsmon-busy 1.4s ease-in-out infinite;
+}
+
+@keyframes hsmon-busy {
+	from {
+		transform: translateX(-100%);
+	}
+
+	to {
+		transform: translateX(225%);
+	}
+}
+
+.hsmon-screen__pill {
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.92);
+	font-weight: 600;
+}
+
+.hsmon-shotcard__others {
+	display: grid;
+	gap: 8px;
+	padding: 0 24px 20px;
+}
+
+.hsmon-shotcard__others h3 {
+	margin: 0;
+	color: var(--hsmon-sub);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.hsmon-shotcard__foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 24px;
+	padding: 12px 24px;
+	border-top: 1px solid var(--hsmon-soft);
+	color: var(--hsmon-sub);
+	font-size: 12px;
+}
+
+.hsmon-shotcard__key {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.hsmon-shotcard__swatch {
+	box-sizing: border-box;
+	width: 18px;
+	height: 12px;
+	border: 2px solid var(--hsmon-critical);
+	border-radius: 3px;
+	background: rgba(204, 24, 24, 0.08);
+}
+
+.hsmon-shotcard__swatch--mark {
+	width: 4px;
+	height: 14px;
+	border: 0;
+	border-radius: 2px;
+	background: var(--hsmon-critical);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hsmon-screen--scroll:hover .hsmon-screen__page,
+	.hsmon-screen--scroll:hover .hsmon-screen__thumb {
+		top: 0;
+		transform: none;
+	}
+
+	/* After the hover rule, so a held screen stays at the end under the mouse. */
+	button.hsmon-screen[aria-pressed="true"] .hsmon-screen__page,
+	button.hsmon-screen[aria-pressed="true"] .hsmon-screen__thumb {
+		top: 100%;
+		transform: translateY(-100%);
+	}
+
+	.hsmon-screen__bar::before {
+		animation: none;
+	}
+}
+
+/* With forced colours the boxes and the marks keep a colour of their own. */
+@media (forced-colors: active) {
+	.hsmon-screen__box,
+	.hsmon-shotcard__swatch {
+		border-color: Highlight;
+	}
+
+	.hsmon-screen__mark,
+	.hsmon-shotcard__swatch--mark {
+		background: Highlight;
+		forced-color-adjust: none;
+	}
+
+	.hsmon-devtab {
+		border-bottom-color: Canvas;
+	}
+
+	.hsmon-devtab[aria-selected="true"] {
+		border-bottom-color: Highlight;
+	}
+}
+
+.hsmon-telegram {
+	margin-top: 8px;
+}
+
+.hsmon-telegram__panel {
+	display: grid;
+	gap: 8px;
+	margin-top: 8px;
+}
+
+.hsmon-telegram__panel p {
+	margin: 0;
+}
+
+.hsmon-telegram__qr {
+	width: 168px;
+	max-width: 100%;
+	padding: 4px;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+}
+
+.hsmon-telegram__qr svg {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.hsmon-telegram__links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 12px;
+}
+
+.hsmon-hub__blocked,
+.hsmon-hub__failed,
+.hsmon-hub__moved {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 8px;
+}
+
+.hsmon-hub__ended {
+	color: var(--hsmon-critical);
+	font-weight: 600;
+}
+
+.hsmon-hub__stale {
+	padding: 8px 10px;
+	background: var(--hsmon-soft);
+	border-radius: 4px;
+}
+
+.hsmon-hub__stale .hsmon-label {
+	margin-right: 6px;
+	background: #fff;
+}
+
+.hsmon-hub__version {
+	padding: 8px 10px;
+	background: var(--hsmon-warning-bg);
+	color: var(--hsmon-warning-text);
+	border-radius: 4px;
+}
+
+.hsmon-hub__version--refused {
+	background: var(--hsmon-critical-bg);
+	color: var(--hsmon-critical);
+	font-weight: 600;
+}
+
+.hsmon-benefits {
+	display: grid;
+	gap: 8px;
+	margin: 0;
+}
+
+.hsmon-benefits li {
+	display: grid;
+	grid-template-columns: 22px minmax(0, 1fr);
+	gap: 6px;
+	margin: 0;
+}
+
+.hsmon-benefits .dashicons {
+	color: var(--hsmon-brand);
+}
+
+.hsmon-example {
+	margin: 0;
+	padding: 8px;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 4px;
+	background: #fff;
+}
+
+.hsmon-example img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.hsmon-example figcaption {
+	margin-top: 6px;
+	color: var(--hsmon-faint);
+	font-size: 12px;
+}
+
+.hsmon-hub__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 14px;
+}
+
+.hsmon-hub__actions form {
+	margin: 0;
+}
+
+/* Settings: the connection card */
+.hsmon-card {
+	display: grid;
+	gap: 10px;
+	max-width: 760px;
+	padding: 16px 20px 20px;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 6px;
+}
+
+.hsmon-card p {
+	margin: 0;
+}
+
+.hsmon-card__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.hsmon-card__head h3 {
+	margin: 0;
+	font-size: 15px;
+}
+
+.hsmon-card__state {
+	margin-left: auto;
+}
+
+.hsmon-card__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+}
+
+.hsmon-card__actions form {
+	margin: 0;
+}
+
+.hsmon-connection__facts {
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--hsmon-text);
+	overflow-wrap: anywhere;
+}
+
+.hsmon-connection__meta {
+	color: var(--hsmon-sub);
+}
+
+.hsmon-danger {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px 24px;
+	margin-top: 10px;
+	padding: 14px 16px;
+	border: 1px solid #f0c8c8;
+	border-radius: 4px;
+	background: var(--hsmon-critical-bg);
+}
+
+.hsmon-danger__text {
+	flex: 1 1 320px;
+}
+
+.hsmon-danger h4 {
+	margin: 0 0 4px;
+	color: var(--hsmon-critical);
+}
+
+.hsmon-danger form {
+	margin: 0;
+}
+
+.wp-core-ui .hsmon-wrap .button.hsmon-danger__button {
+	background: #fff;
+	border-color: var(--hsmon-critical);
+	color: var(--hsmon-critical);
+}
+
+.wp-core-ui .hsmon-wrap .button.hsmon-danger__button:hover,
+.wp-core-ui .hsmon-wrap .button.hsmon-danger__button:focus {
+	border-color: #a31515;
+	background: #fff;
+	color: #a31515;
+}
+
+/* Settings: the page picker */
+.hsmon-picker {
+	display: grid;
+	gap: 10px;
+	max-width: 640px;
+}
+
+.hsmon-picker p {
+	margin: 0;
+}
+
+.hsmon-picker__count {
+	font-weight: 600;
+}
+
+.hsmon-picker__search {
+	position: relative;
+}
+
+.hsmon-picker__search input {
+	width: 100%;
+}
+
+.hsmon-picker__results {
+	position: absolute;
+	z-index: 10;
+	right: 0;
+	left: 0;
+	max-height: 320px;
+	margin: 2px 0 0;
+	overflow-y: auto;
+	background: #fff;
+	border: 1px solid var(--hsmon-line);
+	border-radius: 4px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.hsmon-picker__results li {
+	margin: 0;
+}
+
+.hsmon-picker__results button {
+	display: grid;
+	width: 100%;
+	padding: 8px 12px;
+	border: 0;
+	background: none;
+	text-align: left;
+	cursor: pointer;
+}
+
+.hsmon-picker__results button:hover,
+.hsmon-picker__results button:focus {
+	background: var(--hsmon-brand-bg);
+	outline: 0;
+}
+
+.hsmon-picker__results button:focus-visible {
+	outline: 2px solid var(--hsmon-brand);
+	outline-offset: -2px;
+}
+
+.hsmon-picker__title {
+	font-weight: 600;
+	color: var(--hsmon-text);
+}
+
+.hsmon-picker__meta,
+.hsmon-picker__none {
+	color: var(--hsmon-sub);
+	font-size: 12px;
+}
+
+.hsmon-picker__none {
+	padding: 8px 12px;
+}
+
+.hsmon-picker__list {
+	display: grid;
+	gap: 6px;
+	margin: 0;
+}
+
+.hsmon-picker__list:empty {
+	display: none;
+}
+
+.hsmon-picker__list li {
+	margin: 0;
+}
+
+.hsmon-picker__list label {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 8px;
+}
+
+.hsmon-picker__address {
+	font-family: Menlo, Consolas, Monaco, monospace;
+	font-size: 12px;
+	overflow-wrap: anywhere;
+}
+
+.hsmon-picker__kind {
+	font-weight: 600;
+}
+
+.hsmon-picker__suggest .hsmon-picker__address,
+.hsmon-picker__label {
+	color: var(--hsmon-sub);
+}
+
+.hsmon-picker__add {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 10px;
+}
+
+.hsmon-picker__full {
+	color: var(--hsmon-warning-text);
+	font-weight: 600;
+}
+
+.hsmon-early-status--on {
+	color: var(--hsmon-ok-text, #1f7a3d);
+}
+
+.hsmon-early-status--failed {
+	color: var(--hsmon-critical, #cc1818);
+}
+
+@media (min-width: 783px) {
+	.hsmon-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
+	.hsmon-grid__wide {
+		grid-column: span 2;
+	}
+}
+
+@media (max-width: 960px) {
+	.hsmon-grid__wide,
+	.hsmon-grid__side {
+		grid-column: 1 / -1;
+	}
+
+	.hsmon-head__actions {
+		margin-left: 0;
+	}
+}
+
+/* Phones: the problem's own lines say enough; the count columns go. */
+@media (max-width: 600px) {
+	.hsmon-problems .num,
+	.hsmon-problems .hsmon-nowrap,
+	.hsmon-problems thead th:nth-child(3),
+	.hsmon-problems thead th:nth-child(4) {
+		display: none;
+	}
+
+	.hsmon-shotcard__head {
+		padding: 16px 16px 0;
+	}
+
+	.hsmon-shotcard__take {
+		align-items: flex-start;
+	}
+
+	/* Two tabs share the row; a chip that does not fit goes under its tab's name. */
+	.hsmon-devtabs {
+		flex-wrap: nowrap;
+		gap: 0 12px;
+		padding: 4px 16px 0;
+	}
+
+	.hsmon-devtab {
+		flex: 1 1 0;
+		flex-wrap: wrap;
+		gap: 4px 8px;
+		min-width: 0;
+	}
+
+	.hsmon-devpanel {
+		padding: 16px;
+	}
+
+	.hsmon-devpanel__stage {
+		padding: 20px 12px;
+	}
+
+	.hsmon-shotcard__others {
+		padding: 0 16px 16px;
+	}
+
+	.hsmon-shotcard__foot {
+		padding: 12px 16px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hsmon-wrap * {
+		transition: none !important;
+	}
+}

@@ -1,0 +1,31 @@
+/*
+ * The Hera mark: the Site Monitor menu item on every admin screen, and the
+ * screens' own header and HeraPress card.
+ *
+ * add_menu_page() gets 'none' as its icon, so WordPress prints an empty
+ * .wp-menu-image slot. The glyph is the Hera mark from the HeraPress icon
+ * font, so it takes the menu's colour in every state and admin colour scheme.
+ * Two ids outrank core's dashicons rule without !important; its font
+ * shorthand resets the size and line height, so both are set again. The mark
+ * is wider than tall, so 15px fills the 20px slot.
+ */
+@font-face {
+	font-family: "hera-icon";
+	src: url("../fonts/hera-icon.woff2") format("woff2"), url("../fonts/hera-icon.woff") format("woff");
+	font-weight: normal;
+	font-style: normal;
+	/* An empty slot for a moment reads as loading; a stray character reads as a fault. */
+	font-display: block;
+}
+
+#adminmenu #toplevel_page_hsmon-overview div.wp-menu-image::before {
+	content: "\e686";
+	font-family: "hera-icon";
+	font-size: 15px;
+	line-height: 1.4;
+	font-style: normal;
+	font-weight: normal;
+	speak: never;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}

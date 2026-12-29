@@ -1,0 +1,3111 @@
+# Copyright (C) 2026 HeraPress
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hera Site Monitor 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hera-site-monitor\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T14:20:45+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: hera-site-monitor\n"
+
+#. Plugin Name of the plugin
+#: hera-site-monitor.php
+#: includes/class-hsmon-admin.php:133
+msgid "Hera Site Monitor"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: hera-site-monitor.php
+msgid "https://herapress.com/plugins/hera-site-monitor/"
+msgstr ""
+
+#. Description of the plugin
+#: hera-site-monitor.php
+msgid "Find what is behind a critical error, a broken page or a problem that starts after an update, explained in plain words."
+msgstr ""
+
+#. Author of the plugin
+#: hera-site-monitor.php
+#: admin/views/page-settings.php:120
+#: admin/views/page-settings.php:208
+msgid "HeraPress"
+msgstr ""
+
+#. Author URI of the plugin
+#: hera-site-monitor.php
+msgid "https://herapress.com/"
+msgstr ""
+
+#: admin/views/page-changes.php:20
+#: includes/class-hsmon-admin.php:752
+#: includes/class-hsmon-admin.php:753
+#: includes/class-hsmon-admin.php:1109
+msgid "Changes"
+msgstr ""
+
+#: admin/views/page-changes.php:29
+msgid "Changes on record"
+msgstr ""
+
+#: admin/views/page-changes.php:33
+msgid "In the last 7 days"
+msgstr ""
+
+#: admin/views/page-changes.php:37
+msgid "Followed by a problem"
+msgstr ""
+
+#: admin/views/page-changes.php:43
+msgid "What changed, and what followed"
+msgstr ""
+
+#: admin/views/page-changes.php:46
+msgid "No change on record yet. Updates, activated or deactivated plugins, theme switches and PHP version changes are listed here as they happen."
+msgstr ""
+
+#. translators: %s: number of changes.
+#: admin/views/page-changes.php:50
+#, php-format
+msgid "All (%s)"
+msgstr ""
+
+#. translators: %s: number of changes.
+#: admin/views/page-changes.php:52
+#, php-format
+msgid "Followed by a problem (%s)"
+msgstr ""
+
+#: admin/views/page-changes.php:57
+msgid "No problem started within an hour after any change on record."
+msgstr ""
+
+#: admin/views/page-changes.php:80
+msgid "fixed"
+msgstr ""
+
+#: admin/views/page-changes.php:82
+msgid "ignored"
+msgstr ""
+
+#: admin/views/page-changes.php:84
+msgid "open"
+msgstr ""
+
+#. translators: %s: a span of time, such as "2 mins".
+#: admin/views/page-changes.php:91
+#, php-format
+msgid "%s later:"
+msgstr ""
+
+#. translators: 1: a problem in a few words, 2: number of times, 3: open, fixed or ignored.
+#: admin/views/page-changes.php:93
+#, php-format
+msgid "%1$s, %2$s time, %3$s"
+msgid_plural "%1$s, %2$s times, %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of changes kept.
+#: admin/views/page-changes.php:105
+#, php-format
+msgid "The last %s changes are kept. A problem is listed under a change when it started within the hour after it."
+msgstr ""
+
+#: admin/views/page-overview.php:18
+#: includes/class-hsmon-admin.php:973
+msgid "Critical"
+msgstr ""
+
+#: admin/views/page-overview.php:19
+#: includes/class-hsmon-admin.php:975
+#: includes/class-hsmon-overview.php:574
+msgid "Worth a look"
+msgstr ""
+
+#: admin/views/page-overview.php:20
+#: admin/views/page-pages.php:51
+#: admin/views/page-pages.php:161
+#: includes/class-hsmon-overview.php:1160
+msgid "OK"
+msgstr ""
+
+#: admin/views/page-overview.php:28
+#: includes/class-hsmon-admin.php:725
+#: includes/class-hsmon-admin.php:726
+#: includes/class-hsmon-admin.php:736
+#: includes/class-hsmon-site-health.php:245
+msgid "Site Monitor"
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 mins ago".
+#: admin/views/page-overview.php:47
+#: admin/views/page-pages.php:72
+#, php-format
+msgid "Pages checked %s."
+msgstr ""
+
+#: admin/views/page-overview.php:49
+#: admin/views/page-pages.php:74
+msgid "Not checked yet: the first check runs by itself, or you can run it now."
+msgstr ""
+
+#: admin/views/page-overview.php:53
+#: admin/views/page-pages.php:78
+msgid "The next check is due. WP-Cron is switched off on this site, so it runs when a task on the server runs WordPress's scheduled tasks."
+msgstr ""
+
+#: admin/views/page-overview.php:53
+#: admin/views/page-pages.php:78
+msgid "The next check is due and runs at the next visit to the site."
+msgstr ""
+
+#. translators: %s: a span of time, such as "35 mins".
+#: admin/views/page-overview.php:56
+#: admin/views/page-pages.php:81
+#, php-format
+msgid "Next check in about %s."
+msgstr ""
+
+#: admin/views/page-overview.php:63
+msgid "Not watched from outside."
+msgstr ""
+
+#: admin/views/page-overview.php:65
+msgid "A copy of another site: it sends HeraPress nothing."
+msgstr ""
+
+#: admin/views/page-overview.php:67
+msgid "Alerts by HeraPress. Local sites are not watched from outside."
+msgstr ""
+
+#: admin/views/page-overview.php:71
+msgid "Watched from outside by HeraPress."
+msgstr ""
+
+#: admin/views/page-overview.php:76
+#: admin/views/page-pages.php:86
+msgid "This screen shows the results by itself once the check has run."
+msgstr ""
+
+#. translators: %s: seven numbers, one per day, such as "0, 2, 1".
+#: admin/views/page-overview.php:96
+#, php-format
+msgid "Per day, the last 7 days: %s"
+msgstr ""
+
+#: admin/views/page-overview.php:128
+msgid "Problems"
+msgstr ""
+
+#. translators: %s: number of problems.
+#: admin/views/page-overview.php:134
+#, php-format
+msgid "Open (%s)"
+msgstr ""
+
+#. translators: %s: number of problems.
+#: admin/views/page-overview.php:136
+#, php-format
+msgid "Ignored (%s)"
+msgstr ""
+
+#. translators: %s: number of problems.
+#: admin/views/page-overview.php:138
+#, php-format
+msgid "Fixed in the last 7 days (%s)"
+msgstr ""
+
+#: admin/views/page-overview.php:150
+msgid "No problem is ignored. A problem you ignore comes back here only if it gets worse."
+msgstr ""
+
+#: admin/views/page-overview.php:152
+msgid "Nothing was fixed in the last 7 days."
+msgstr ""
+
+#: admin/views/page-overview.php:154
+msgid "Nothing to report. Problems found on this site are listed here, with what went wrong, where it came from and how often it happened."
+msgstr ""
+
+#: admin/views/page-overview.php:162
+msgid "Severity"
+msgstr ""
+
+#: admin/views/page-overview.php:163
+msgid "Problem"
+msgstr ""
+
+#: admin/views/page-overview.php:164
+msgid "Times"
+msgstr ""
+
+#: admin/views/page-overview.php:165
+msgid "Last seen"
+msgstr ""
+
+#: admin/views/page-overview.php:166
+#: admin/views/page-overview.php:203
+msgid "Actions"
+msgstr ""
+
+#: admin/views/page-overview.php:180
+msgid "It no longer counts in the status at the top. If it is solved, choose Mark as fixed under Actions."
+msgstr ""
+
+#: admin/views/page-overview.php:183
+msgid "Details"
+msgstr ""
+
+#: admin/views/page-overview.php:189
+msgid "Why it matters:"
+msgstr ""
+
+#: admin/views/page-overview.php:192
+msgid "What to do:"
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 mins ago".
+#: admin/views/page-overview.php:195
+#, php-format
+msgid "First seen %s."
+msgstr ""
+
+#: admin/views/page-overview.php:212
+msgid "If it happens again, it comes back to the list as \"Back again\"."
+msgstr ""
+
+#: admin/views/page-overview.php:212
+msgid "Mark as fixed"
+msgstr ""
+
+#: admin/views/page-overview.php:219
+msgid "Ignore until it gets worse"
+msgstr ""
+
+#: admin/views/page-overview.php:219
+msgid "Stop ignoring"
+msgstr ""
+
+#. translators: %s: seconds, such as 0.42.
+#: admin/views/page-pages.php:26
+#, php-format
+msgid "%s s"
+msgstr ""
+
+#: admin/views/page-pages.php:33
+#: admin/views/page-settings.php:38
+#: includes/class-hsmon-admin.php:744
+#: includes/class-hsmon-admin.php:745
+#: includes/class-hsmon-admin.php:1108
+msgid "Page checks"
+msgstr ""
+
+#: admin/views/page-pages.php:47
+msgid "page on the list"
+msgid_plural "pages on the list"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/page-pages.php:55
+msgid "With a problem"
+msgstr ""
+
+#: admin/views/page-pages.php:59
+#: admin/views/page-pages.php:164
+#: includes/class-hsmon-overview.php:1163
+#: includes/class-hsmon-overview.php:1581
+msgid "Could not check"
+msgstr ""
+
+#: admin/views/page-pages.php:63
+msgid "Checks this week"
+msgstr ""
+
+#: admin/views/page-pages.php:92
+msgid "Pages on the list"
+msgstr ""
+
+#: admin/views/page-pages.php:93
+#: includes/class-hsmon-overview.php:1586
+msgid "Choose pages"
+msgstr ""
+
+#: admin/views/page-pages.php:99
+#: includes/class-hsmon-overview.php:448
+msgid "Page"
+msgstr ""
+
+#: admin/views/page-pages.php:100
+msgid "Result"
+msgstr ""
+
+#: admin/views/page-pages.php:101
+msgid "Status code"
+msgstr ""
+
+#: admin/views/page-pages.php:102
+msgid "Last 24 checks"
+msgstr ""
+
+#: admin/views/page-pages.php:103
+msgid "Load time"
+msgstr ""
+
+#: admin/views/page-pages.php:104
+msgid "What was found"
+msgstr ""
+
+#: admin/views/page-pages.php:123
+msgid "No answer"
+msgstr ""
+
+#. translators: 1: checks that passed, 2: checks with a problem, 3: checks that could not run.
+#: admin/views/page-pages.php:127
+#, php-format
+msgid "%1$s OK, %2$s with a problem, %3$s could not run"
+msgstr ""
+
+#. translators: 1: average load time, 2: slowest load time.
+#: admin/views/page-pages.php:138
+#, php-format
+msgid "avg %1$s · max %2$s"
+msgstr ""
+
+#: admin/views/page-pages.php:141
+msgid "Not measured"
+msgstr ""
+
+#: admin/views/page-pages.php:152
+msgid "Nothing wrong found."
+msgstr ""
+
+#: admin/views/page-pages.php:162
+#: includes/class-hsmon-overview.php:1161
+#: includes/class-hsmon-overview.php:1349
+msgid "Problem found"
+msgstr ""
+
+#: admin/views/page-pages.php:163
+#: includes/class-hsmon-overview.php:1162
+msgid "Broken"
+msgstr ""
+
+#: admin/views/page-pages.php:165
+msgid "One mark per check, the oldest on the left."
+msgstr ""
+
+#: admin/views/page-settings.php:20
+#: includes/class-hsmon-admin.php:760
+msgid "Site Monitor Settings"
+msgstr ""
+
+#: admin/views/page-settings.php:39
+msgid "Every hour the site requests these pages as a logged-out visitor, then their own stylesheets and scripts, and looks for signs that a page is broken."
+msgstr ""
+
+#. translators: 1: a page, such as Home page or /shop/, 2: Desktop or Mobile.
+#: admin/views/page-settings.php:43
+#: includes/class-hsmon-overview.php:167
+msgid "Home page"
+msgstr ""
+
+#: admin/views/page-settings.php:44
+msgid "Always checked."
+msgstr ""
+
+#: admin/views/page-settings.php:47
+msgid "More pages to check"
+msgstr ""
+
+#. translators: 1: pages chosen, 2: most pages that can be chosen.
+#: admin/views/page-settings.php:51
+#: includes/class-hsmon-admin.php:922
+#, php-format
+msgid "%1$s of %2$s chosen"
+msgstr ""
+
+#: admin/views/page-settings.php:53
+msgid "Find a page to add"
+msgstr ""
+
+#: admin/views/page-settings.php:54
+msgid "Search pages, posts and products"
+msgstr ""
+
+#: admin/views/page-settings.php:63
+msgid "Suggested, one page of each kind:"
+msgstr ""
+
+#: admin/views/page-settings.php:71
+msgid "Add an address"
+msgstr ""
+
+#: admin/views/page-settings.php:74
+msgid "That is the most pages a check loads. Untick one to add another."
+msgstr ""
+
+#: admin/views/page-settings.php:75
+msgid "The cart page of a WooCommerce store is always checked too. Each check loads every page and its files on your own server, every hour, so the list stays short. Pages built from the same template break together: one page of each kind is enough."
+msgstr ""
+
+#: admin/views/page-settings.php:81
+msgid "Errors while plugins load"
+msgstr ""
+
+#: admin/views/page-settings.php:84
+msgid "Catch errors earlier"
+msgstr ""
+
+#: admin/views/page-settings.php:88
+msgid "Also record PHP fatal errors raised while WordPress loads the plugins that come before Hera Site Monitor"
+msgstr ""
+
+#. translators: 1: file name, 2: folder name.
+#: admin/views/page-settings.php:96
+#, php-format
+msgid "This copies one small file, %1$s, into %2$s. WordPress loads it before the other plugins, and on the sites of this network where this box is ticked it keeps a fatal error raised while they load, for Hera Site Monitor to record. It is removed when Hera Site Monitor is deactivated for the whole network or deleted, and copied back once Hera Site Monitor is active again and a network administrator opens the dashboard of a site where this box is ticked."
+msgstr ""
+
+#. translators: 1: file name, 2: folder name.
+#: admin/views/page-settings.php:98
+#, php-format
+msgid "This copies one small file, %1$s, into %2$s. WordPress loads it before the other plugins, and it keeps a fatal error raised while they load, for Hera Site Monitor to record. It is removed when you untick this box, deactivate Hera Site Monitor or delete it, and copied back when you activate Hera Site Monitor again while this box is ticked."
+msgstr ""
+
+#: admin/views/page-settings.php:106
+msgid "Only an administrator who can install plugins can change this. On a multisite network, that is a network administrator."
+msgstr ""
+
+#: admin/views/page-settings.php:109
+msgid "On: fatal errors raised while plugins load are recorded."
+msgstr ""
+
+#. translators: %s: plan name, such as Free.
+#: admin/views/page-settings.php:128
+#, php-format
+msgid "%s plan"
+msgstr ""
+
+#. translators: 1: the site, its plan and kind, such as "example.com - Free plan - Live site", 2: a date.
+#: admin/views/page-settings.php:134
+#, php-format
+msgid "%1$s (connected on %2$s)"
+msgstr ""
+
+#: admin/views/page-settings.php:142
+#: admin/views/part-hub.php:29
+msgid "Connected to HeraPress"
+msgstr ""
+
+#: admin/views/page-settings.php:143
+msgid "Connected"
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 mins ago".
+#: admin/views/page-settings.php:150
+#: admin/views/part-hub.php:265
+#, php-format
+msgid "Last contact with HeraPress %s."
+msgstr ""
+
+#: admin/views/page-settings.php:152
+#: admin/views/part-hub.php:267
+msgid "The first contact with HeraPress happens within 15 minutes."
+msgstr ""
+
+#. translators: %s: number of events.
+#: admin/views/page-settings.php:157
+#: admin/views/part-hub.php:272
+#, php-format
+msgid "%s event is waiting to be sent."
+msgid_plural "%s events are waiting to be sent."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/page-settings.php:162
+#: admin/views/part-hub.php:277
+msgid "HeraPress sees this as a local or staging site, so it does not count towards your 3 free sites."
+msgstr ""
+
+#: admin/views/page-settings.php:162
+#: admin/views/part-hub.php:277
+msgid "HeraPress sees this as a local or staging site."
+msgstr ""
+
+#: admin/views/page-settings.php:172
+#: admin/views/part-hub.php:51
+#: includes/class-hsmon-overview.php:1690
+msgid "Copy of another site"
+msgstr ""
+
+#: admin/views/page-settings.php:177
+#: admin/views/part-shots.php:138
+#: includes/class-hsmon-overview.php:452
+#: includes/class-hsmon-overview.php:1697
+msgid "Open in HeraPress"
+msgstr ""
+
+#: admin/views/page-settings.php:181
+#: admin/views/page-settings.php:199
+msgid "Disconnect"
+msgstr ""
+
+#. translators: %s: the address the site was connected with, such as example.com.
+#: admin/views/page-settings.php:184
+#, php-format
+msgid "On this copy, Disconnect forgets the connection and tells HeraPress nothing, so %s stays connected and monitored."
+msgstr ""
+
+#: admin/views/page-settings.php:186
+msgid "Disconnecting stops the checks from outside, the screenshots and the alerts, and the site stops sending to HeraPress. HeraPress keeps this site's approved looks and latest screenshots for 30 days in case you connect it again with the same account, then deletes them. You can delete them sooner from this site's page in your HeraPress dashboard."
+msgstr ""
+
+#. translators: %s: the address the site was connected with, such as example.com.
+#: admin/views/page-settings.php:192
+#, php-format
+msgid "Forget the connection on this copy? %s stays connected to HeraPress."
+msgstr ""
+
+#. translators: %s: the site's address, such as example.com.
+#: admin/views/page-settings.php:194
+#, php-format
+msgid "Disconnect %s from HeraPress? Checks from outside, screenshots and alerts stop now. HeraPress keeps this site's approved looks and latest screenshots for 30 days in case you connect it again with the same account, then deletes them."
+msgstr ""
+
+#: admin/views/page-settings.php:209
+#: includes/class-hsmon-overview.php:1681
+msgid "Not connected"
+msgstr ""
+
+#: admin/views/page-settings.php:212
+#: admin/views/part-hub.php:308
+msgid "HeraPress ended this site's connection: it was disconnected from the HeraPress dashboard, or HeraPress had not heard from it for 30 days. Connect again to resume."
+msgstr ""
+
+#: admin/views/page-settings.php:214
+msgid "Nothing is sent to HeraPress until you connect. A free HeraPress account adds what only a check from outside can see: uptime every 5 minutes, daily screenshots of the home page on desktop and mobile, and alerts by email."
+msgstr ""
+
+#: admin/views/page-settings.php:219
+#: admin/views/part-hub.php:327
+msgid "Connect to HeraPress"
+msgstr ""
+
+#: admin/views/page-settings.php:221
+#: admin/views/part-hub.php:338
+msgid "What is sent"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: admin/views/part-head.php:25
+#, php-format
+msgid "Checking %s page. This usually takes less than a minute."
+msgid_plural "Checking %s pages. This usually takes less than a minute."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/part-head.php:30
+msgid "Check pages now"
+msgstr ""
+
+#: admin/views/part-head.php:33
+msgid "Help"
+msgstr ""
+
+#. translators: %s: a date, such as "March 1, 2028".
+#: admin/views/part-hub.php:38
+#, php-format
+msgid "HeraPress will stop serving this version of Hera Site Monitor on %s. Update the plugin to keep monitoring this site."
+msgstr ""
+
+#: admin/views/part-hub.php:40
+msgid "HeraPress will soon stop serving this version of Hera Site Monitor. Update the plugin to keep monitoring this site."
+msgstr ""
+
+#: admin/views/part-hub.php:44
+msgid "Go to Plugins"
+msgstr ""
+
+#: admin/views/part-hub.php:55
+msgid "HeraPress does not check local sites from outside or take their screenshots. It sends this site's alerts when the plugin reports a fatal error, a broken page or a burst of failed orders. The alerts sent show here within 15 minutes."
+msgstr ""
+
+#. translators: %s: number of minutes.
+#: admin/views/part-hub.php:63
+#, php-format
+msgid "HeraPress checks this site from outside every %s minute and takes daily desktop and mobile screenshots of the home page. Its first results show here within 15 minutes."
+msgid_plural "HeraPress checks this site from outside every %s minutes and takes daily desktop and mobile screenshots of the home page. Its first results show here within 15 minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/part-hub.php:74
+#: includes/class-hsmon-overview.php:1750
+msgid "Not current"
+msgstr ""
+
+#: admin/views/part-hub.php:77
+msgid "What you see below is from then."
+msgstr ""
+
+#: admin/views/part-hub.php:80
+msgid "Problems found on this site are kept and sent when it answers."
+msgstr ""
+
+#: admin/views/part-hub.php:86
+msgid "Uptime"
+msgstr ""
+
+#: admin/views/part-hub.php:88
+msgid "HeraPress does not check local sites from outside or take their screenshots. It sends this site's alerts when the plugin reports a fatal error, a broken page or a burst of failed orders."
+msgstr ""
+
+#. translators: %s: when, such as "Today, 9:12 am".
+#: admin/views/part-hub.php:94
+#, php-format
+msgid "Down since %s."
+msgstr ""
+
+#. translators: %s: when, such as "Today, 9:12 am".
+#: admin/views/part-hub.php:94
+msgid "Down."
+msgstr ""
+
+#. translators: %s: when, such as "Yesterday, 3:14 am".
+#: admin/views/part-hub.php:97
+#, php-format
+msgid "Up since %s."
+msgstr ""
+
+#. translators: %s: when, such as "Yesterday, 3:14 am".
+#: admin/views/part-hub.php:97
+msgid "Up."
+msgstr ""
+
+#: admin/views/part-hub.php:99
+msgid "HeraPress sees a maintenance or coming soon page. It does not count as downtime."
+msgstr ""
+
+#: admin/views/part-hub.php:101
+#: includes/class-hsmon-overview.php:667
+msgid "HeraPress could not see the site: a bot check or a firewall answered instead."
+msgstr ""
+
+#: admin/views/part-hub.php:103
+msgid "Waiting for the first check from outside."
+msgstr ""
+
+#. translators: %s: a span of time, such as "10 mins".
+#: admin/views/part-hub.php:108
+#, php-format
+msgid "Checked every %s."
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 mins ago".
+#: admin/views/part-hub.php:113
+#, php-format
+msgid "Last checked %s."
+msgstr ""
+
+#. translators: %s: a date.
+#: admin/views/part-hub.php:126
+#, php-format
+msgid "%s no check could see the site"
+msgstr ""
+
+#. translators: 1: a date, 2: a percentage, such as 99.98.
+#: admin/views/part-hub.php:128
+#, php-format
+msgid "%1$s %2$s%%"
+msgstr ""
+
+#. translators: %s: number of days.
+#: admin/views/part-hub.php:149
+#, php-format
+msgid "over the last %s day"
+msgid_plural "over the last %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: a percentage, such as 99.98, 2: a span of days, such as "over the last 7 days", 3: number of outages, 4: how long the site was down, such as "2 mins".
+#: admin/views/part-hub.php:153
+#, php-format
+msgid "%1$s%% up %2$s, %3$s outage, %4$s down."
+msgid_plural "%1$s%% up %2$s, %3$s outages, %4$s down."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: a percentage, such as 99.98, 2: a span of days, such as "over the last 7 days".
+#: admin/views/part-hub.php:155
+#, php-format
+msgid "%1$s%% up %2$s, no outage."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: admin/views/part-hub.php:164
+#: includes/class-hsmon-overview.php:1458
+#, php-format
+msgid "HTTP %d"
+msgstr ""
+
+#. translators: 1: when it started, such as "Yesterday, 3:12 am", 2: how long, such as "2 mins", 3: what HeraPress saw, such as "HTTP 503" or "timeout".
+#: admin/views/part-hub.php:168
+#, php-format
+msgid "Last outage: %1$s, for %2$s (%3$s)."
+msgstr ""
+
+#. translators: 1: when it started, such as "Today, 9:12 am", 2: what HeraPress saw, such as "HTTP 503" or "timeout".
+#: admin/views/part-hub.php:170
+#, php-format
+msgid "Outage since %1$s (%2$s)."
+msgstr ""
+
+#. translators: %s: number of days.
+#: admin/views/part-hub.php:181
+#, php-format
+msgid "Alerts in the last %s day"
+msgid_plural "Alerts in the last %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of alerts, 2: emails sent, 3: Telegram messages sent.
+#: admin/views/part-hub.php:186
+#, php-format
+msgid "%1$s alert sent: %2$s by email, %3$s by Telegram."
+msgid_plural "%1$s alerts sent: %2$s by email, %3$s by Telegram."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/part-hub.php:188
+msgid "No alert was needed."
+msgstr ""
+
+#: admin/views/part-hub.php:195
+msgid "Not delivered"
+msgstr ""
+
+#. translators: 1: number of alert messages, 2: of them by email, 3: of them by Telegram.
+#: admin/views/part-hub.php:198
+#, php-format
+msgid "%1$s alert message could not be delivered: %2$s by email, %3$s by Telegram."
+msgid_plural "%1$s alert messages could not be delivered: %2$s by email, %3$s by Telegram."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/part-hub.php:200
+msgid "Check the addresses and chats in your HeraPress dashboard, then click Send a test alert."
+msgstr ""
+
+#: admin/views/part-hub.php:206
+msgid "Email not delivered"
+msgstr ""
+
+#: admin/views/part-hub.php:207
+msgid "Alert emails are not delivered: the mail server of your HeraPress account's address refused earlier alerts. Change the address in your HeraPress dashboard, or connect Telegram."
+msgstr ""
+
+#: admin/views/part-hub.php:213
+msgid "Telegram is linked: alerts also arrive in a Telegram chat."
+msgstr ""
+
+#. translators: %s: the bot command /sites.
+#: admin/views/part-hub.php:217
+#, php-format
+msgid "To stop them there, send %s to the bot in that chat, or unlink the chat in your HeraPress dashboard."
+msgstr ""
+
+#: admin/views/part-hub.php:223
+msgid "This site's plan allows one Telegram chat, and a group counts as one. To use another chat, unlink this one first."
+msgstr ""
+
+#: admin/views/part-hub.php:229
+msgid "Connect Telegram"
+msgstr ""
+
+#: admin/views/part-hub.php:230
+msgid "Connect Telegram in your HeraPress dashboard"
+msgstr ""
+
+#: admin/views/part-hub.php:249
+msgid "Send a test alert"
+msgstr ""
+
+#. translators: %s: plan name, such as Free.
+#: admin/views/part-hub.php:261
+#, php-format
+msgid "%s plan."
+msgstr ""
+
+#. translators: %s: number of days.
+#: admin/views/part-hub.php:289
+#, php-format
+msgid "The free plan keeps %s day of history. Paid HeraPress plans keep more."
+msgid_plural "The free plan keeps %s days of history. Paid HeraPress plans keep more."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/part-hub.php:292
+msgid "See plans"
+msgstr ""
+
+#: admin/views/part-hub.php:292
+#: admin/views/part-hub.php:299
+#: admin/views/part-hub.php:302
+#: admin/views/part-shots.php:29
+#: includes/class-hsmon-admin.php:996
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: admin/views/part-hub.php:297
+#: includes/class-hsmon-admin.php:459
+#: includes/class-hsmon-admin.php:467
+msgid "Open your HeraPress dashboard"
+msgstr ""
+
+#: admin/views/part-hub.php:299
+msgid "See history"
+msgstr ""
+
+#: admin/views/part-hub.php:302
+msgid "See report"
+msgstr ""
+
+#: admin/views/part-hub.php:304
+msgid "Connection settings"
+msgstr ""
+
+#: admin/views/part-hub.php:310
+msgid "See your site from outside"
+msgstr ""
+
+#: admin/views/part-hub.php:312
+msgid "Hera Site Monitor sees problems from inside your site. It cannot tell you when the server is down, or how a page looks on a phone. A free HeraPress account adds what only an outside check can see:"
+msgstr ""
+
+#: admin/views/part-hub.php:314
+msgid "Uptime from outside"
+msgstr ""
+
+#: admin/views/part-hub.php:314
+msgid "every 5 minutes, checked twice before you hear about it."
+msgstr ""
+
+#: admin/views/part-hub.php:315
+msgid "Daily screenshots"
+msgstr ""
+
+#: admin/views/part-hub.php:315
+msgid "of the home page on desktop and mobile, with changed areas boxed."
+msgstr ""
+
+#: admin/views/part-hub.php:316
+msgid "Alerts by email"
+msgstr ""
+
+#: admin/views/part-hub.php:316
+msgid "when the site goes down, a fatal error happens or a page breaks, and 7 days of history."
+msgstr ""
+
+#: admin/views/part-hub.php:319
+msgid "Example of a visual check: the approved look of a page beside today's capture, with the changed areas boxed in red."
+msgstr ""
+
+#: admin/views/part-hub.php:320
+msgid "Example from a demo site, not your site."
+msgstr ""
+
+#: admin/views/part-hub.php:333
+msgid "Show what HeraPress adds"
+msgstr ""
+
+#: admin/views/part-hub.php:333
+msgid "Maybe later"
+msgstr ""
+
+#: admin/views/part-hub.php:337
+msgid "Free for up to 3 sites; local and staging sites don't count. Nothing is sent until you connect."
+msgstr ""
+
+#: admin/views/part-screen.php:35
+msgid "Hover or click to scroll"
+msgstr ""
+
+#: admin/views/part-screen.php:35
+msgid "Hover to scroll"
+msgstr ""
+
+#: admin/views/part-screen.php:35
+msgid "Tap to scroll"
+msgstr ""
+
+#: admin/views/part-screen.php:56
+msgid "Taking a new screenshot"
+msgstr ""
+
+#: admin/views/part-shots.php:37
+msgid "Screenshots"
+msgstr ""
+
+#: admin/views/part-shots.php:48
+msgid "Take new screenshots"
+msgstr ""
+
+#: admin/views/part-shots.php:60
+msgid "Device"
+msgstr ""
+
+#: admin/views/part-shots.php:84
+msgid "Show the change"
+msgstr ""
+
+#: admin/views/part-shots.php:84
+msgid "Show the next change"
+msgstr ""
+
+#: admin/views/part-shots.php:101
+msgid "Open full size"
+msgstr ""
+
+#: admin/views/part-shots.php:127
+msgid "Other pages"
+msgstr ""
+
+#: admin/views/part-shots.php:138
+#: includes/class-hsmon-overview.php:452
+msgid "Review in HeraPress"
+msgstr ""
+
+#: admin/views/part-shots.php:153
+msgid "Changed since the approved look"
+msgstr ""
+
+#: admin/views/part-shots.php:156
+msgid "Where on the page it changed"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:129
+msgid "Hera Site Monitor keeps a list of the PHP errors and broken pages it finds, in this site's database. Before an error message is stored, email addresses, IP addresses and the query part of web addresses in it are replaced; any other text it quotes is kept. Each problem is removed 30 days after it was last seen."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:130
+msgid "When an administrator connects the site to HeraPress, the plugin sends HeraPress the site's address, its PHP, WordPress and plugin versions, its web server software, summaries of PHP errors with the same replacements, the updates of plugins, themes and WordPress and other changes such as a plugin activated or a theme switched, the results of the checks of the site's own pages, whether a maintenance or coming soon mode is on, and counts of failed orders and of emails that could not be sent. It sends no orders, no customer records and no content of the site's pages; an error message can quote other text, which is sent as it is. HeraPress then also loads the site's public home page from outside, to check that it is up and to take screenshots of it. Suggested text:"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:131
+msgid "This site uses Hera Site Monitor by HeraPress to find technical problems. When it is connected to HeraPress, technical information about the site, such as error summaries and update notes, is sent to HeraPress (https://herapress.com/). Email addresses and IP addresses in error messages are replaced before they are sent. HeraPress also visits the site's public home page to check that it is up and to take screenshots of it."
+msgstr ""
+
+#. translators: %d: how many pages are checked at most, the home page included.
+#: includes/class-hsmon-admin.php:208
+#, php-format
+msgid "Some pages were left out: the home page, which is always checked, repeated pages, addresses on another site, and pages over the limit of %d in total."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:265
+#: includes/class-hsmon-admin.php:303
+#: includes/class-hsmon-admin.php:324
+#: includes/class-hsmon-admin.php:361
+#: includes/class-hsmon-connection.php:365
+#: includes/class-hsmon-connection.php:392
+#: includes/class-hsmon-connection.php:512
+#: includes/class-hsmon-connection.php:681
+#: includes/class-hsmon-connection.php:702
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:434
+msgid "the site"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:438
+msgid "Marked as fixed. If the problem happens again, it comes back to the list."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:440
+msgid "That problem was already marked as fixed or no longer exists."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:442
+msgid "Ignored until it gets worse: it comes back to this list once it has happened as many times again, and at least 10 more times."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:444
+msgid "No longer ignored. The problem is back on the list."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:446
+msgid "Pages checked. The results are below."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:448
+msgid "Connected to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:450
+#: includes/class-hsmon-connection.php:494
+msgid "This site is already connected to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:452
+msgid "Disconnected from HeraPress. Nothing more is sent."
+msgstr ""
+
+#. translators: %s: the site's address, such as example.com.
+#: includes/class-hsmon-admin.php:457
+#, php-format
+msgid "This site forgot its connection and sends HeraPress nothing more, but HeraPress could not be told. Until you disconnect %s in your HeraPress dashboard, HeraPress keeps checking it from outside and sending its alerts."
+msgstr ""
+
+#. translators: %s: the address the site was connected with, such as example.com.
+#: includes/class-hsmon-admin.php:465
+#, php-format
+msgid "This copy forgot the connection of %1$s, which stays connected to HeraPress. HeraPress was not told. If %1$s no longer exists, for example because the site moved here, disconnect it in your HeraPress dashboard, or HeraPress keeps checking it and emails you that it is offline."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:471
+msgid "Your HeraPress account has no free site left. Disconnect one in your HeraPress dashboard to connect this one."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:473
+msgid "Connect was cancelled. This site is not connected to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:476
+msgid "The connection to HeraPress was not finished. Start again with Connect to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:498
+#: includes/class-hsmon-connection.php:784
+msgid "HeraPress could not send a test alert. Try again later."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:514
+msgid "Open Site Monitor"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:546
+#: includes/class-hsmon-connection.php:840
+msgid "HeraPress could not take new screenshots. Try again later."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:559
+msgid "HeraPress is sending a test alert to every email address and Telegram chat this site's alerts go to. It usually arrives within a few minutes."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:569
+msgid "One test message to every email address and Telegram chat this site's alerts go to, even while alerts are muted."
+msgstr ""
+
+#. translators: %s: number of times.
+#: includes/class-hsmon-admin.php:573
+#: includes/class-hsmon-overview.php:221
+#, php-format
+msgid "%s left today."
+msgid_plural "%s left today."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-admin.php:589
+msgid "local site"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:591
+msgid "staging site"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:593
+msgid "live site"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-hsmon-admin.php:625
+#, php-format
+msgid "Plugin: %s"
+msgstr ""
+
+#. translators: %s: theme name.
+#: includes/class-hsmon-admin.php:629
+#, php-format
+msgid "Theme: %s"
+msgstr ""
+
+#. translators: %s: file or folder name of a must-use plugin.
+#: includes/class-hsmon-admin.php:632
+#, php-format
+msgid "Must-use plugin: %s"
+msgstr ""
+
+#. translators: %s: path of a page of this site, such as /contact/.
+#: includes/class-hsmon-admin.php:635
+#, php-format
+msgid "Page: %s"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:637
+msgid "WooCommerce store"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:639
+msgid "WordPress core"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:641
+msgid "Other code"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:658
+msgid "Fatal error"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:658
+msgid "PHP warning"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:661
+msgid "Page check"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:664
+#: includes/class-hsmon-overview.php:1643
+msgid "Email"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:667
+msgid "Store"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:683
+msgid "Seen since Hera Site Monitor started watching. It may be older."
+msgstr ""
+
+#. translators: %s: one or more changes, such as "Plugin X updated from 1.2 to 1.3".
+#: includes/class-hsmon-admin.php:691
+#, php-format
+msgid "Started after a change the daily check found: %s."
+msgstr ""
+
+#. translators: 1: a span of time, such as "4 mins", 2: one or more changes, such as "Plugin X updated from 1.2 to 1.3".
+#: includes/class-hsmon-admin.php:695
+#, php-format
+msgid "Started %1$s after: %2$s."
+msgstr ""
+
+#. translators: 1: file path, 2: line number.
+#: includes/class-hsmon-admin.php:711
+#, php-format
+msgid "%1$s, line %2$d"
+msgstr ""
+
+#. translators: 1: where the error was raised, 2: file and line of the plugin or theme code that called it.
+#: includes/class-hsmon-admin.php:714
+#, php-format
+msgid "%1$s, called from %2$s"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:737
+#: includes/class-hsmon-admin.php:1107
+msgid "Overview"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:761
+#: includes/class-hsmon-admin.php:1110
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: number of critical problems.
+#: includes/class-hsmon-admin.php:796
+#, php-format
+msgid "%s critical problem"
+msgid_plural "%s critical problems"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-admin.php:808
+#: includes/class-hsmon-admin.php:1021
+#: includes/class-hsmon-admin.php:1038
+#: includes/class-hsmon-admin.php:1052
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:850
+msgid "The new screenshots are in. The screen now shows them."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:851
+msgid "Telegram is linked. The screen now shows it."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:877
+msgid "Sending a test alert..."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:878
+msgid "No answer came back. Reload this screen, and try again if the test alert does not arrive."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:894
+msgid "Scan this code with your phone. Telegram opens the HeraPress Alerts bot: tap Start, then Connect."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:895
+msgid "QR code that opens the HeraPress Alerts bot in Telegram"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:896
+msgid "Open Telegram"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:897
+msgid "Add to a group"
+msgstr ""
+
+#. translators: %s: a one-time code, such as K7M2Q9XA.
+#: includes/class-hsmon-admin.php:899
+#, php-format
+msgid "Or send this code to the bot: %s"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:900
+msgid "The code works once, for 10 minutes. For the next 30 minutes, this screen updates by itself once the chat is linked."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:901
+msgid "HeraPress could not give a code. Try again in a few minutes."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:902
+msgid "This code has expired."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:903
+msgid "Get a new code"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:904
+msgid "This screen has stopped watching for the link. Reload it to see whether the chat is linked."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:905
+msgid "Reload this screen"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:923
+msgid "No page found."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:940
+msgid "The page check has finished. The screen now shows its results."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:941
+msgid "Reload this screen to see newer results."
+msgstr ""
+
+#: includes/class-hsmon-admin.php:977
+msgid "For information"
+msgstr ""
+
+#. translators: %s: a span of time, such as "5 mins".
+#: includes/class-hsmon-admin.php:1013
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#. translators: 1: first item shown, 2: last item shown, 3: all items.
+#: includes/class-hsmon-admin.php:1079
+#, php-format
+msgid "Showing %1$s to %2$s of %3$s"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:1085
+msgid "Previous"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:1095
+msgid "Next"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:1112
+msgid "Site Monitor screens"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:1134
+msgid "Local site"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:1136
+msgid "Staging site"
+msgstr ""
+
+#: includes/class-hsmon-admin.php:1138
+msgid "Live site"
+msgstr ""
+
+#. translators: 1: plugin name, 2: old version, 3: new version.
+#: includes/class-hsmon-changes.php:372
+#, php-format
+msgid "Plugin %1$s updated from %2$s to %3$s"
+msgstr ""
+
+#. translators: 1: plugin name, 2: version.
+#: includes/class-hsmon-changes.php:375
+#, php-format
+msgid "Plugin %1$s %2$s installed"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-hsmon-changes.php:378
+#, php-format
+msgid "Plugin %s removed"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-hsmon-changes.php:381
+#, php-format
+msgid "Plugin %s activated"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-hsmon-changes.php:384
+#, php-format
+msgid "Plugin %s deactivated"
+msgstr ""
+
+#. translators: 1: theme name, 2: old version, 3: new version.
+#: includes/class-hsmon-changes.php:387
+#, php-format
+msgid "Theme %1$s updated from %2$s to %3$s"
+msgstr ""
+
+#. translators: 1: previous theme name, 2: new theme name.
+#: includes/class-hsmon-changes.php:390
+#, php-format
+msgid "Theme switched from %1$s to %2$s"
+msgstr ""
+
+#. translators: 1: old WordPress version, 2: new WordPress version.
+#: includes/class-hsmon-changes.php:393
+#, php-format
+msgid "WordPress updated from %1$s to %2$s"
+msgstr ""
+
+#. translators: 1: old PHP version, 2: new PHP version.
+#: includes/class-hsmon-changes.php:396
+#, php-format
+msgid "PHP changed from %1$s to %2$s"
+msgstr ""
+
+#: includes/class-hsmon-connection.php:188
+msgid "Every 15 minutes (Hera Site Monitor)"
+msgstr ""
+
+#: includes/class-hsmon-connection.php:396
+msgid "This link has expired. Start again with Connect to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:442
+msgid "HeraPress sent back an incomplete answer. Start again with Connect to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:466
+msgid "HeraPress did not finish the connection safely, so this site is not connected. Start again with Connect to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:497
+msgid "HeraPress could not be reached. Check that your server can make outgoing requests, then start again."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:501
+msgid "The connection was not finished in time. Start again with Connect to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:603
+#: includes/class-hsmon-connection.php:751
+#: includes/class-hsmon-connection.php:810
+msgid "This site is not connected to HeraPress."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:622
+msgid "This site already sends alerts to as many Telegram chats as its plan allows. Unlink a chat in your HeraPress dashboard to connect another."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:623
+msgid "HeraPress cannot link Telegram right now. Try again later."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:628
+#: includes/class-hsmon-connection.php:775
+msgid "HeraPress ended this site's connection."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:639
+msgid "HeraPress did not send a code. Try again later."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:772
+msgid "No test alerts are left today. Try again tomorrow."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:781
+msgid "HeraPress has nowhere to send a test alert. Turn on site alert emails in your HeraPress dashboard, or connect Telegram."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:830
+msgid "HeraPress cannot take new screenshots right now. Try again later."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:833
+msgid "HeraPress ended this site's connection, so it takes no screenshots."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:836
+msgid "HeraPress does not check local sites from outside, so it takes no screenshots of this one."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:1393
+msgid "This version of Hera Site Monitor is no longer supported. Update the plugin to keep monitoring this site."
+msgstr ""
+
+#: includes/class-hsmon-connection.php:1435
+msgid "HeraPress could not be reached. Try again in a few minutes."
+msgstr ""
+
+#. translators: 1: the address the site was connected with, such as example.com, 2: its address now, such as staging.example.com.
+#: includes/class-hsmon-connection.php:1457
+#, php-format
+msgid "This site was connected to HeraPress as %1$s, and its address is now %2$s. A copy of a site, such as a staging or local copy, keeps the connection of the site it was copied from, so this copy sends HeraPress nothing and its problems are not reported as those of %1$s. To monitor this copy, or if the site moved here, click Disconnect under Site Monitor > Settings, which forgets the connection here only, then connect it again. If %1$s no longer exists, disconnect it in your HeraPress dashboard too."
+msgstr ""
+
+#: includes/class-hsmon-early.php:111
+#: includes/class-hsmon-early.php:203
+msgid "This site does not let plugins change its files (DISALLOW_FILE_MODS), so errors cannot be caught earlier."
+msgstr ""
+
+#: includes/class-hsmon-early.php:124
+msgid "The file is not in wp-content/mu-plugins. An administrator who can install plugins can save these settings to copy it again."
+msgstr ""
+
+#: includes/class-hsmon-early.php:253
+msgid "The early catcher file could not be removed from wp-content/mu-plugins. You can delete it there yourself."
+msgstr ""
+
+#. translators: %s: file name.
+#: includes/class-hsmon-early.php:349
+#, php-format
+msgid "Another file named %s is already in wp-content/mu-plugins, so it was left alone."
+msgstr ""
+
+#: includes/class-hsmon-early.php:361
+msgid "WordPress cannot write files directly on this server, so errors cannot be caught earlier. Everything else works as usual."
+msgstr ""
+
+#: includes/class-hsmon-early.php:363
+msgid "The wp-content/mu-plugins folder could not be created, so errors cannot be caught earlier."
+msgstr ""
+
+#: includes/class-hsmon-early.php:365
+msgid "The file could not be copied into wp-content/mu-plugins, so errors cannot be caught earlier."
+msgstr ""
+
+#. translators: 1: a page, such as Home page or /shop/, 2: Desktop or Mobile.
+#: includes/class-hsmon-overview.php:167
+#, php-format
+msgctxt "a page and a device"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: a page, such as Home page or /shop/, 2: Desktop or Mobile.
+#: includes/class-hsmon-overview.php:167
+#: includes/class-hsmon-overview.php:281
+msgid "Mobile"
+msgstr ""
+
+#. translators: 1: a page, such as Home page or /shop/, 2: Desktop or Mobile.
+#: includes/class-hsmon-overview.php:167
+#: includes/class-hsmon-overview.php:281
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:194
+msgid "A page looks broken"
+msgstr ""
+
+#. translators: %s: number of screenshots.
+#: includes/class-hsmon-overview.php:197
+#, php-format
+msgid "%s change to review"
+msgid_plural "%s changes to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-overview.php:204
+msgid "Taking new screenshots of the home page. They usually show here within 2 minutes."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:206
+msgid "No screenshot yet. The first ones are taken within a day."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:208
+msgid "HeraPress saw a maintenance page, so it kept one screen of it and compared nothing. The approved look stays as it was."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:210
+msgid "HeraPress saw a coming soon page, so it kept one screen of it and compared nothing. The approved look stays as it was."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:212
+msgid "HeraPress could not see the home page itself, so it kept one screen of what it saw and compared nothing. The approved look stays as it was."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:215
+msgid "The home page as visitors see it, taken from outside by HeraPress every day on a desktop screen and a phone."
+msgstr ""
+
+#. translators: %s: when, such as "Today, 9:12 am".
+#: includes/class-hsmon-overview.php:226
+#, php-format
+msgid "Available again %s."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:230
+msgid "Within about 2 minutes."
+msgstr ""
+
+#. translators: 1: how many times a day, 2: when, such as "Today, 6:12 am".
+#: includes/class-hsmon-overview.php:238
+#, php-format
+msgid "Checked %1$s time a day. Last check %2$s."
+msgid_plural "Checked %1$s times a day. Last check %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: when, such as "Today, 6:12 am".
+#: includes/class-hsmon-overview.php:241
+#, php-format
+msgid "Checked daily. Last check %s."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:283
+msgid "Desktop screenshot comes here"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:283
+msgid "Mobile screenshot comes here"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:291
+msgid "Desktop screenshot. Scroll through the whole page"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:291
+msgid "Mobile screenshot. Scroll through the whole page"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:298
+msgid "No screenshot on a desktop screen yet."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:298
+msgid "No screenshot on a phone yet."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:325
+msgid "No picture for this screenshot."
+msgstr ""
+
+#. translators: %s: what HeraPress saw instead of the page, such as Maintenance page.
+#: includes/class-hsmon-overview.php:375
+#, php-format
+msgid "What HeraPress saw on a desktop screen: %s"
+msgstr ""
+
+#. translators: %s: what HeraPress saw instead of the page, such as Maintenance page.
+#: includes/class-hsmon-overview.php:377
+#, php-format
+msgid "What HeraPress saw on a phone: %s"
+msgstr ""
+
+#. translators: %s: a width in pixels, such as 1,366.
+#: includes/class-hsmon-overview.php:381
+#, php-format
+msgid "The home page on a desktop screen, %s pixels wide"
+msgstr ""
+
+#. translators: %s: a width in pixels, such as 390.
+#: includes/class-hsmon-overview.php:383
+#, php-format
+msgid "The home page on a phone, %s pixels wide"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:385
+msgid "The top of the home page on a desktop screen"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:385
+msgid "The top of the home page on a phone"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:391
+#: includes/class-hsmon-overview.php:1430
+#: includes/class-hsmon-overview.php:1773
+msgid "Looks broken"
+msgstr ""
+
+#. translators: %s: number of areas that changed.
+#: includes/class-hsmon-overview.php:395
+#, php-format
+msgid "%s area"
+msgid_plural "%s areas"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of areas that changed.
+#: includes/class-hsmon-overview.php:395
+msgid "Changed"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:399
+msgid "Approved"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:401
+msgid "Matches"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:406
+msgid "HeraPress saw a maintenance page instead of the home page, so it compared nothing and kept the approved look."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:408
+msgid "HeraPress saw a coming soon page instead of the home page, so it compared nothing and kept the approved look."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:410
+msgid "HeraPress could not see the home page itself, so it compared nothing and kept the approved look."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:413
+msgid "The page looks broken on a desktop screen: it is much shorter than the approved look, as when an error stops a page halfway."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:413
+msgid "The page looks broken on a phone: it is much shorter than the approved look, as when an error stops a page halfway."
+msgstr ""
+
+#. translators: %s: number of areas.
+#: includes/class-hsmon-overview.php:417
+#, php-format
+msgid "%s area changed on a desktop screen since the approved look, boxed in red."
+msgid_plural "%s areas changed on a desktop screen since the approved look, boxed in red."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of areas.
+#: includes/class-hsmon-overview.php:419
+#, php-format
+msgid "%s area changed on a phone since the approved look, boxed in red."
+msgid_plural "%s areas changed on a phone since the approved look, boxed in red."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-overview.php:421
+msgid "Something changed on a desktop screen since the approved look."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:421
+msgid "Something changed on a phone since the approved look."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:423
+msgid "Later screenshots are compared with this one."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:425
+msgid "Nothing has changed on a desktop screen since the approved look."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:425
+msgid "Nothing has changed on a phone since the approved look."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:429
+msgid "Taken"
+msgstr ""
+
+#. translators: %s: a width in pixels, such as 1,366.
+#: includes/class-hsmon-overview.php:433
+#, php-format
+msgid "%s px wide"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:434
+msgid "Screen"
+msgstr ""
+
+#. translators: %1$s: a height in pixels, 15,000.
+#: includes/class-hsmon-overview.php:439
+#, php-format
+msgid "This page is taller than %1$s px. HeraPress checks and shows its first %1$s px."
+msgstr ""
+
+#. translators: %s: a height in pixels, such as 3,290.
+#: includes/class-hsmon-overview.php:442
+#, php-format
+msgid "%s px tall"
+msgstr ""
+
+#. translators: %s: a height in pixels, such as 3,290.
+#: includes/class-hsmon-overview.php:445
+#, php-format
+msgid "%s px tall, all of it checked"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:569
+msgid "Critical problem"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:580
+msgid "Coming soon mode"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:580
+#: includes/class-hsmon-overview.php:1346
+msgid "Maintenance mode"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:589
+msgid "All clear"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:705
+msgid "The site still loads its own home page. If visitors can open the site too, a firewall or security service may be blocking HeraPress's checks."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:706
+msgid "If visitors can open the site, a firewall or security service may be blocking HeraPress's checks."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:717
+msgid "How to let HeraPress through"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:728
+msgid "How to let the check through"
+msgstr ""
+
+#. translators: %s: when, such as "Today, 9:12 am".
+#: includes/class-hsmon-overview.php:752
+#, php-format
+msgid "HeraPress finds the site down from outside since %s."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:753
+msgid "HeraPress finds the site down from outside."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:756
+msgid "The site's own check of its home page failed too: the page was broken or did not answer."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:772
+msgid "Maintenance mode is on: WordPress is installing updates, and visitors see its maintenance message until it is done. PHP errors are still recorded."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:776
+msgid "Coming soon mode is on, so visitors see a coming soon page instead of the site."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:777
+msgid "Maintenance mode is on, so visitors see a maintenance page instead of the site."
+msgstr ""
+
+#. translators: %s: plugin name, such as Elementor.
+#: includes/class-hsmon-overview.php:780
+#, php-format
+msgid "It was turned on in %s."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:783
+msgid "PHP errors are still recorded."
+msgstr ""
+
+#. translators: %s: number of other critical problems.
+#: includes/class-hsmon-overview.php:816
+#, php-format
+msgid "%s more critical problem is listed below."
+msgid_plural "%s more critical problems are listed below."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of problems.
+#: includes/class-hsmon-overview.php:835
+#: includes/class-hsmon-overview.php:840
+#, php-format
+msgid "%s problem is worth a look. Nothing critical is open."
+msgid_plural "%s problems are worth a look. Nothing critical is open."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-overview.php:842
+msgid "No page on the list could be checked at the last check."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:848
+msgid "No page on the list could be checked at the last check, so the page checks cannot tell whether a page is broken. The list below says why. PHP errors are still recorded."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:858
+msgid "The page checks have not run yet: WordPress's scheduled tasks (WP-Cron) did not start them. Click Check pages now, and ask your host whether WP-Cron runs on this site. PHP errors are still recorded."
+msgstr ""
+
+#. translators: %s: a span of time, such as "3 hours".
+#: includes/class-hsmon-overview.php:860
+#, php-format
+msgid "The hourly page check has been due for %s and has not run: WordPress's scheduled tasks (WP-Cron) did not start it. Click Check pages now, and ask your host whether WP-Cron runs on this site. PHP errors are still recorded."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:862
+msgid "WP-Cron is switched off in wp-config.php, so the checks run only when a task on the server runs WordPress's scheduled tasks."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:868
+msgid "All clear so far. PHP errors are recorded as they happen, and the pages get their first check a few minutes after activation."
+msgstr ""
+
+#. translators: 1: number of pages that passed, 2: number of pages that could not be checked, 3: how long ago, such as "5 mins ago".
+#: includes/class-hsmon-overview.php:877
+#, php-format
+msgid "All clear. No open problems: %1$s page passed its check %3$s, and %2$s could not be checked."
+msgid_plural "All clear. No open problems: %1$s pages passed their check %3$s, and %2$s could not be checked."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of pages, 2: how long ago, such as "5 mins ago".
+#: includes/class-hsmon-overview.php:881
+#, php-format
+msgid "All clear. No open problems, and the %1$s page on the list passed its check %2$s."
+msgid_plural "All clear. No open problems, and the %1$s pages on the list passed their check %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-overview.php:900
+msgid "The site ran out of memory"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:903
+msgid "A request ran out of time"
+msgstr ""
+
+#. translators: %s: plugin, theme or other code the error happened in.
+#: includes/class-hsmon-overview.php:906
+#, php-format
+msgid "Fatal error in %s"
+msgstr ""
+
+#. translators: %s: plugin, theme or other code the error happened in.
+#: includes/class-hsmon-overview.php:906
+#, php-format
+msgid "PHP warning in %s"
+msgstr ""
+
+#. translators: %s: path of a page, such as /contact/.
+#: includes/class-hsmon-overview.php:910
+#, php-format
+msgid "%s looks broken"
+msgstr ""
+
+#. translators: %s: path of a page, such as /members/.
+#: includes/class-hsmon-overview.php:914
+#, php-format
+msgid "%s could not be checked"
+msgstr ""
+
+#. translators: 1: path of a page, such as /gallery/, 2: what was found, such as Script missing.
+#: includes/class-hsmon-overview.php:918
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:920
+msgid "An email could not be sent"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:923
+msgid "Failed orders are piling up"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:926
+msgid "Orders stopped coming in"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:928
+msgid "Problem in the store"
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 mins ago".
+#: includes/class-hsmon-overview.php:973
+#, php-format
+msgid "Fixed %s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:976
+msgid "Got worse while ignored"
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 mins ago".
+#: includes/class-hsmon-overview.php:980
+#, php-format
+msgid "Ignored %s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:983
+msgid "Not seen for 7 days"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:986
+msgid "Back again"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:989
+msgid "New"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:992
+msgid "Ongoing"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1002
+msgid "PHP stopped the request when it used all the memory it may use. The code named here is only where it stopped, not necessarily the code at fault. If it started after an update, look at that change first. Otherwise ask your host to raise PHP's memory limit, or raise WP_MEMORY_LIMIT in wp-config.php."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1004
+msgid "PHP stopped the request when it ran longer than it may. The code named here is only where it stopped, not necessarily the code at fault: a slow outside service, a large import or a loop can cause it. If it started after an update, look at that change first. Otherwise ask your host about PHP's time limit, max_execution_time."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1006
+msgid "If it started after an update, go back to the previous version or update again when a fix comes out. Otherwise send this message to the developer of the code named here."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1009
+msgid "A warning does not stop the page, but it often points to a bug that can get worse after the next update."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1010
+msgid "Send this message to the developer of the code named here, or ignore it until it gets worse."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1012
+msgid "Check the settings of the plugin or service that sends this site's email, then send a test email."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1020
+msgid "Open Plugins"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1022
+msgid "Open Themes"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1024
+msgid "Open the page"
+msgstr ""
+
+#. translators: %s: where PHP stopped, such as "Plugin: Example Shop" or "WordPress core".
+#: includes/class-hsmon-overview.php:1038
+#, php-format
+msgid "Where PHP stopped: %s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1063
+msgid "A fatal error stops the request it happens on: this one stopped a screen in wp-admin, which showed \"There has been a critical error on this website\" or a blank page."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1066
+msgid "A fatal error stops the request it happens on: this one stopped a background request, so a button, form, block or app that relies on it may not work."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1068
+msgid "A fatal error stops the request it happens on: this one stopped a scheduled task, so what it does, such as sending emails or publishing posts, may not happen."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1070
+msgid "A fatal error stops the request it happens on: this one stopped a WP-CLI command."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1072
+msgid "A fatal error stops the page it happens on. Visitors see \"There has been a critical error on this website\" or a blank page."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1088
+msgid "Open the page to see what visitors see. If a change is named above, undo it first: go back to the previous version of that plugin or theme. A fatal error on this screen may name the code at fault."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1090
+msgid "Open the page to see what visitors see. If a change is named above, undo it first. Otherwise look for a fatal error on this screen, or ask your host for the server's error log."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1092
+msgid "WordPress cannot reach its database. Ask your host whether the database server is running, and check that the database name, user and password in wp-config.php are still right."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1094
+msgid "If no update is running any more, delete the file named .maintenance in the site's main folder, or ask your host to, then run the update again."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1096
+msgid "Ask your host or developer to stop PHP showing errors on the live site, for example with WP_DEBUG_DISPLAY set to false in wp-config.php, and send the message to the developer of the code it names."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1098
+msgid "Check your redirection, SSL and cache plugins, and that the WordPress Address and Site Address under Settings > General are right."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1100
+msgid "If the page moved, take it off the list under Settings and add its new address. If it should still be there, check that it is published."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1105
+msgid "Clear the cache of any caching or optimisation plugin, then click Check pages now. If a change is named above, update or reinstall that plugin or theme."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1107
+msgid "Clear the cache of any caching or optimisation plugin, then click Check pages now. If a change is named above, update or reinstall that plugin or theme. If the page now carries its styles inside it on purpose, click Mark as fixed: the next check takes the page as it is now."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1109
+msgid "Load those files over https://: change their addresses in the theme, page builder or plugin that adds them."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1111
+msgid "Open the page and compare it with what it should show. If part of it is missing, undo a change named above, or restore the page from its revisions or a backup. If the page is meant to be shorter now, click Mark as fixed: the next check takes the page as it is now."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1113
+msgid "Edit the cart page and add back WooCommerce's Cart block, or the [woocommerce_cart] shortcode if the page is built with shortcodes."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1115
+msgid "The site could not load its own page. Ask your host whether the server may send requests to itself, which Tools > Site Health also tests, or allow them in your firewall or security plugin. Until then this page is not checked."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1117
+msgid "Allow requests from your server to itself in your firewall or security plugin, or take this page off the list if it needs a password. Until then this page is not checked."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1119
+msgid "Let requests from your own server through the security service that answered, such as Cloudflare, or take this page off the list. Until then this page is not checked."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1121
+msgid "A firewall or a security rule may refuse the check. Allow requests from your server to itself in your firewall or security plugin, or ask your host. Until then this page is not checked."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1124
+msgid "Take the checkout off the list under Settings: the check has no cart, so it can never see the checkout, and the cart page is checked already."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1126
+msgid "If the page moved, take it off the list under Settings and add the address it now sends visitors to."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1128
+msgid "A page behind a password cannot be checked. Take it off the list under Settings, or check it yourself after a change."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1130
+msgid "Nothing to do while the site is meant to be closed. If it should be open, turn off maintenance or coming soon mode in the plugin that turned it on."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1132
+msgid "Open WooCommerce > Orders, show the failed orders and read their notes, then check your payment provider's dashboard."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1134
+msgid "Place a test order to see whether the checkout and the payment methods work, and look for errors in your payment provider's dashboard."
+msgstr ""
+
+#. translators: %s: address of a page of this site, such as /en/.
+#: includes/class-hsmon-overview.php:1149
+#, php-format
+msgid "Checked at %s, where the home page sends visitors."
+msgstr ""
+
+#. translators: 1: pages that passed, 2: pages checked.
+#: includes/class-hsmon-overview.php:1164
+#: includes/class-hsmon-overview.php:1571
+msgid "Not checked yet"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1173
+msgid "Waiting for its first check."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1180
+msgid "This is not a problem with the page itself."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1182
+msgid "No problem found."
+msgstr ""
+
+#. translators: 1: a finding in a few words, 2: number of other findings.
+#: includes/class-hsmon-overview.php:1191
+#, php-format
+msgid "%1$s +%2$s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-hsmon-overview.php:1260
+#, php-format
+msgid "The server answers with error %d instead of the page."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1262
+msgid "The page asks for a password, so it is not checked."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1264
+msgid "Visitors see \"There has been a critical error on this website\"."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1266
+msgid "Visitors see \"Error establishing a database connection\"."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1268
+msgid "Visitors see the maintenance message instead of the page."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1270
+msgid "PHP warnings or notices show in the page, where visitors see them."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1272
+#: includes/class-hsmon-page-check.php:680
+msgid "The page redirects in a loop and never loads."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1274
+msgid "The page loads but shows nothing."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1276
+msgid "The address answers \"not found\". The page may have moved."
+msgstr ""
+
+#. translators: %s: file name, such as style.css.
+#: includes/class-hsmon-overview.php:1279
+msgid "A stylesheet cannot be loaded, so the page may lose its design."
+msgstr ""
+
+#. translators: %s: file name, such as style.css.
+#: includes/class-hsmon-overview.php:1279
+#, php-format
+msgid "%s cannot be loaded, so the page may lose its design."
+msgstr ""
+
+#. translators: %s: file name, such as style.css.
+#: includes/class-hsmon-overview.php:1282
+msgid "Browsers refuse a stylesheet, so the page may lose its design."
+msgstr ""
+
+#. translators: %s: file name, such as style.css.
+#: includes/class-hsmon-overview.php:1282
+#, php-format
+msgid "Browsers refuse %s, so the page may lose its design."
+msgstr ""
+
+#. translators: %s: file name, such as slider.js.
+#: includes/class-hsmon-overview.php:1285
+msgid "A script cannot be loaded, so menus, sliders or forms may stop working."
+msgstr ""
+
+#. translators: %s: file name, such as slider.js.
+#: includes/class-hsmon-overview.php:1285
+#, php-format
+msgid "%s cannot be loaded, so menus, sliders or forms may stop working."
+msgstr ""
+
+#. translators: %s: file name, such as slider.js.
+#: includes/class-hsmon-overview.php:1288
+msgid "Browsers refuse a script, so menus, sliders or forms may stop working."
+msgstr ""
+
+#. translators: %s: file name, such as slider.js.
+#: includes/class-hsmon-overview.php:1288
+#, php-format
+msgid "Browsers refuse %s, so menus, sliders or forms may stop working."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1290
+msgid "Some files load over insecure http://, and browsers block them."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1292
+msgid "The page no longer loads any stylesheet and shows without its design."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1294
+msgid "The page is much shorter than at the last good check. Part of it may be missing."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1296
+msgid "The cart page no longer shows the cart."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1298
+msgid "The site was refused its own page, often by a firewall or a password. Not a problem with the page."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1300
+msgid "A security check answered instead of the page. Not a problem with the page."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1302
+msgid "The site could not reach its own page. Not a problem with the page."
+msgstr ""
+
+#. translators: %s: the address the page sent the check on to, such as /cart/.
+#: includes/class-hsmon-overview.php:1305
+msgid "The page sent the check on to another address, so it was not checked."
+msgstr ""
+
+#. translators: %s: the address the page sent the check on to, such as /cart/.
+#: includes/class-hsmon-overview.php:1305
+#, php-format
+msgid "The page sent the check on to %s, so it was not checked."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-hsmon-overview.php:1308
+#, php-format
+msgid "The page answered with HTTP %d instead of the page, so it was not checked."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1310
+msgid "Visitors see the site's maintenance or coming soon page, so the page was not checked."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1312
+msgid "See the problem on the Site Monitor screen for details."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1325
+msgid "Server error"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1326
+msgid "Critical error message"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1327
+msgid "Database error"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1328
+msgid "Maintenance message"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1329
+msgid "PHP messages in the page"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1330
+msgid "Redirect loop"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1331
+#: includes/class-hsmon-overview.php:1448
+msgid "Blank page"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1332
+msgid "Page not found"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1333
+msgid "Stylesheet missing"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1334
+msgid "Stylesheet refused"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1335
+msgid "Script missing"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1336
+msgid "Script refused"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1337
+msgid "Insecure files"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1338
+msgid "No stylesheet"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1339
+msgid "Much smaller than before"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1340
+msgid "Cart missing"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1341
+msgid "Refused"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1342
+msgid "Security challenge"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1343
+msgid "Could not connect"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1344
+msgid "Sent elsewhere"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1345
+msgid "Unexpected answer"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1347
+msgid "Password"
+msgstr ""
+
+#. translators: 1 and 2: two parts joined by a dot, such as "Refused · 403".
+#: includes/class-hsmon-overview.php:1354
+#, php-format
+msgid "%1$s · %2$s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1401
+msgid "Until you review it, HeraPress tells you about further changes to this page at most once a day."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1403
+msgid "Until you review it, HeraPress tells you about further changes to this page at most once a day, and at once if it looks broken."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1428
+msgid "Approved look recorded"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1430
+msgid "Changed, to review"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1434
+msgid "Matches the approved look"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1439
+#: includes/class-hsmon-overview.php:1733
+msgid "Maintenance"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1439
+#: includes/class-hsmon-overview.php:1734
+msgid "Maintenance page"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1442
+msgid "Coming soon"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1442
+msgid "Coming soon page"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1445
+msgid "Bot check"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1445
+msgid "Blocked by a bot check"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1452
+msgid "Error page"
+msgstr ""
+
+#. translators: %d: HTTP status code, such as 404.
+#: includes/class-hsmon-overview.php:1460
+#, php-format
+msgid "The page answered HTTP %d"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1465
+msgid "Not seen"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1465
+msgid "Could not be seen"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1525
+msgid "None last week either"
+msgstr ""
+
+#. translators: %s: a number.
+#: includes/class-hsmon-overview.php:1528
+#, php-format
+msgid "This week, %s more than last week"
+msgstr ""
+
+#. translators: %s: a number.
+#: includes/class-hsmon-overview.php:1531
+#, php-format
+msgid "This week, %s fewer than last week"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1533
+msgid "This week, as many as last week"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1539
+msgid "PHP errors"
+msgstr ""
+
+#. translators: %s: number of fatal errors.
+#: includes/class-hsmon-overview.php:1552
+#, php-format
+msgid "%s fatal error"
+msgid_plural "%s fatal errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-overview.php:1553
+msgid "None this week"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1558
+msgid "Early errors: on"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1558
+msgid "Early errors: not working"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1558
+msgid "Early errors: off"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1559
+msgid "See why"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1559
+msgid "Turn on"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1568
+msgid "Pages"
+msgstr ""
+
+#. translators: 1: pages that passed, 2: pages checked.
+#: includes/class-hsmon-overview.php:1571
+#, php-format
+msgid "%1$s of %2$s OK"
+msgstr ""
+
+#. translators: %s: number of page checks.
+#: includes/class-hsmon-overview.php:1573
+#, php-format
+msgid "%s check this week"
+msgid_plural "%s checks this week"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-overview.php:1575
+msgid "View page checks"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1585
+msgid "Only the home page and the cart are checked"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1585
+msgid "Only the home page is checked"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1602
+msgid "Updates and changes"
+msgstr ""
+
+#. translators: %s: number of changes or orders.
+#: includes/class-hsmon-overview.php:1605
+#: includes/class-hsmon-overview.php:1629
+#, php-format
+msgid "%s this week"
+msgid_plural "%s this week"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of changes.
+#: includes/class-hsmon-overview.php:1607
+#, php-format
+msgid "%s followed by a problem"
+msgid_plural "%s followed by a problem"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of changes.
+#: includes/class-hsmon-overview.php:1607
+msgid "None followed by a problem"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1609
+msgid "View changes"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1626
+msgid "Store orders"
+msgstr ""
+
+#. translators: %s: number of failed orders.
+#: includes/class-hsmon-overview.php:1631
+#, php-format
+msgid "%s failed in the last 24 hours"
+msgid_plural "%s failed in the last 24 hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of failed orders.
+#: includes/class-hsmon-overview.php:1631
+msgid "None failed in the last 24 hours"
+msgstr ""
+
+#. translators: %s: number of emails.
+#: includes/class-hsmon-overview.php:1646
+#, php-format
+msgid "%s sent this week"
+msgid_plural "%s sent this week"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of emails.
+#: includes/class-hsmon-overview.php:1648
+#, php-format
+msgid "%s could not be sent"
+msgid_plural "%s could not be sent"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of emails.
+#: includes/class-hsmon-overview.php:1648
+msgid "None failed"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1670
+msgid "From outside"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1672
+msgid "Watched by HeraPress"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1683
+#: includes/class-hsmon-overview.php:1692
+msgid "Learn more"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1689
+msgid "Copy"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1691
+msgid "This copy sends HeraPress nothing. The HeraPress card says why."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1701
+msgid "Alerts only"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1702
+msgid "Local sites are not checked from outside."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1706
+msgid "The first results arrive within 15 minutes."
+msgstr ""
+
+#. translators: %s: when, such as "Today, 9:12 am".
+#: includes/class-hsmon-overview.php:1714
+#: includes/class-hsmon-overview.php:1716
+msgid "Down"
+msgstr ""
+
+#. translators: %s: when, such as "Today, 9:12 am".
+#: includes/class-hsmon-overview.php:1716
+#, php-format
+msgid "Down since %s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1717
+msgid "Confirmed by a second check from outside."
+msgstr ""
+
+#. translators: %s: a percentage, such as 99.98.
+#: includes/class-hsmon-overview.php:1720
+#: includes/class-hsmon-overview.php:1722
+msgid "Up"
+msgstr ""
+
+#. translators: %s: a percentage, such as 99.98.
+#: includes/class-hsmon-overview.php:1722
+#, php-format
+msgid "%s%% up"
+msgstr ""
+
+#. translators: %s: number of days.
+#: includes/class-hsmon-overview.php:1725
+#, php-format
+msgid "Last %s day"
+msgid_plural "Last %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: a span of days, such as "Last 7 days", 2: number of outages, 3: how long the site was down, such as "2 mins".
+#: includes/class-hsmon-overview.php:1728
+#, php-format
+msgid "%1$s, %2$s outage, %3$s down"
+msgid_plural "%1$s, %2$s outages, %3$s down"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: a span of days, such as "Last 7 days".
+#: includes/class-hsmon-overview.php:1730
+#, php-format
+msgid "%s, no outage"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1735
+msgid "Visitors see a maintenance or coming soon page. It does not count as downtime."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1738
+msgid "Could not see"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1739
+msgid "Could not see the site"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1740
+msgid "A bot check or a firewall answered instead."
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1743
+msgid "Waiting for the first check"
+msgstr ""
+
+#. translators: %s: how long ago, such as "3 hours ago".
+#: includes/class-hsmon-overview.php:1754
+#, php-format
+msgid "Last seen up %s"
+msgstr ""
+
+#. translators: %s: how long ago, such as "3 hours ago".
+#: includes/class-hsmon-overview.php:1757
+#, php-format
+msgid "Last seen down %s"
+msgstr ""
+
+#. translators: %s: how long ago, such as "3 hours ago".
+#: includes/class-hsmon-overview.php:1760
+#, php-format
+msgid "Last checked %s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1768
+msgid "See screenshots"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1770
+msgid "Screenshots: none yet"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1773
+msgid "Screenshots:"
+msgstr ""
+
+#. translators: %s: number of screenshots.
+#: includes/class-hsmon-overview.php:1777
+#, php-format
+msgid "Screenshots: %s change to review"
+msgid_plural "Screenshots: %s changes to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: what HeraPress saw instead of the page, such as Maintenance page.
+#: includes/class-hsmon-overview.php:1782
+#, php-format
+msgid "Screenshots: %s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1784
+msgid "Screenshots: match the approved look"
+msgstr ""
+
+#. translators: %s: when, such as "Today, 4:58 pm".
+#: includes/class-hsmon-overview.php:1805
+#, php-format
+msgid "HeraPress has not answered since %s."
+msgstr ""
+
+#. translators: %s: when, such as "Today, 4:58 pm".
+#: includes/class-hsmon-overview.php:1808
+#, php-format
+msgid "HeraPress has not checked the site from outside since %s."
+msgstr ""
+
+#. translators: %s: when, such as "Today, 4:58 pm".
+#: includes/class-hsmon-overview.php:1811
+#, php-format
+msgid "No contact with HeraPress since %s."
+msgstr ""
+
+#. translators: 1: a day, such as Today, 2: a time of day.
+#: includes/class-hsmon-overview.php:1824
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1836
+msgid "Today"
+msgstr ""
+
+#: includes/class-hsmon-overview.php:1839
+msgid "Yesterday"
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:121
+msgid "Settings saved. The pages you added are checked within a few minutes, and their results show on the Site Monitor screen."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:439
+msgid "The page asks for a password, so the check cannot see it."
+msgstr ""
+
+#. translators: %s: address of the cart page, such as /cart/.
+#: includes/class-hsmon-page-check.php:654
+#, php-format
+msgid "WooCommerce sends visitors with an empty cart from the checkout to the cart page (%s). The check has no cart, so the checkout itself could not be checked."
+msgstr ""
+
+#. translators: %s: the address the page sent the check on to, such as /new-page/.
+#: includes/class-hsmon-page-check.php:657
+#, php-format
+msgid "The page sent the check on to %s, so this page itself could not be checked. If the page has moved, put its new address on the list instead."
+msgstr ""
+
+#. translators: %s: the error the site's own request ran into.
+#: includes/class-hsmon-page-check.php:683
+#, php-format
+msgid "The site could not load this page to check it: %s"
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:687
+msgid "Cloudflare answered with its browser check instead of the page, so the page could not be checked."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-hsmon-page-check.php:692
+#, php-format
+msgid "The page refused the check (HTTP %d). A firewall, a security plugin or password protection may stop the site from loading its own pages."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:699
+msgid "The page shows WordPress's \"There has been a critical error on this website\" message."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:703
+msgid "The page shows \"Error establishing a database connection\"."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:707
+msgid "The page shows WordPress's maintenance message, \"Briefly unavailable for scheduled maintenance\". If no update is running, an update may have stopped half way."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:713
+msgid "The store is in coming soon mode, so visitors see its coming soon page and the page itself could not be checked."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:715
+msgid "The site is in coming soon mode, so visitors see its coming soon page and the page itself could not be checked."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:717
+msgid "The site is in maintenance mode, so visitors see its maintenance page and the page itself could not be checked."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-hsmon-page-check.php:725
+#, php-format
+msgid "The page answers with a server error (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-hsmon-page-check.php:730
+#, php-format
+msgid "The page answers \"not found\" (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-hsmon-page-check.php:736
+#, php-format
+msgid "The page answered with HTTP %d instead of the page, so it could not be checked. A firewall or a security plugin may have refused the check."
+msgstr ""
+
+#: includes/class-hsmon-page-check.php:740
+msgid "The page is blank."
+msgstr ""
+
+#. translators: %s: PHP message kind, such as Warning.
+#: includes/class-hsmon-page-check.php:745
+#, php-format
+msgid "PHP messages (\"%s\") are printed into the page, where visitors can see them."
+msgstr ""
+
+#. translators: 1: number of files, 2: one of their addresses.
+#: includes/class-hsmon-page-check.php:755
+#, php-format
+msgid "%1$d file is loaded over insecure http:// on this https page, and browsers block it: %2$s"
+msgid_plural "%1$d files are loaded over insecure http:// on this https page, and browsers block them, for example %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of stylesheets at the last good check.
+#: includes/class-hsmon-page-check.php:770
+#, php-format
+msgid "The page no longer loads any stylesheet, so it shows without its design. At the last good check it loaded %d."
+msgstr ""
+
+#. translators: 1: characters of text on the page now, 2: characters of text at the last good check.
+#: includes/class-hsmon-page-check.php:776
+#, php-format
+msgid "The page shows much less text than at the last good check (%1$s characters instead of %2$s). Part of it may be missing."
+msgstr ""
+
+#. translators: 1: page size now, 2: page size at the last good check, both in characters.
+#: includes/class-hsmon-page-check.php:783
+#, php-format
+msgid "The page is much smaller than at the last good check (%1$s characters instead of %2$s). Part of it may be missing."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: file path.
+#: includes/class-hsmon-page-check.php:865
+#, php-format
+msgid "A stylesheet the page needs cannot be loaded (HTTP %1$d): %2$s. The page may show without its design."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: file path.
+#: includes/class-hsmon-page-check.php:868
+#, php-format
+msgid "A script the page needs cannot be loaded (HTTP %1$d): %2$s. Menus, sliders or forms may stop working."
+msgstr ""
+
+#. translators: 1: the file type the server sent, 2: file path.
+#: includes/class-hsmon-page-check.php:877
+#, php-format
+msgid "A stylesheet is sent as \"%1$s\" instead of \"text/css\", so browsers refuse it: %2$s."
+msgstr ""
+
+#. translators: 1: the file type the server sent, 2: file path.
+#: includes/class-hsmon-page-check.php:882
+#, php-format
+msgid "A script is sent as \"%1$s\" with \"nosniff\", so browsers refuse it: %2$s."
+msgstr ""
+
+#: includes/class-hsmon-page-picker.php:53
+msgid "Shop"
+msgstr ""
+
+#: includes/class-hsmon-page-picker.php:54
+msgid "My account"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-hsmon-page-picker.php:60
+#, php-format
+msgid "Product: %s"
+msgstr ""
+
+#. translators: %s: product category name.
+#: includes/class-hsmon-page-picker.php:62
+#, php-format
+msgid "Product category: %s"
+msgstr ""
+
+#. translators: %s: post title.
+#: includes/class-hsmon-page-picker.php:66
+#, php-format
+msgid "Post: %s"
+msgstr ""
+
+#. translators: %s: category name.
+#: includes/class-hsmon-page-picker.php:68
+#, php-format
+msgid "Category: %s"
+msgstr ""
+
+#. translators: %s: page title.
+#: includes/class-hsmon-page-picker.php:240
+#, php-format
+msgid "Page with a form: %s"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:44
+msgid "PHP errors seen by Hera Site Monitor"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:48
+msgid "Page checks by Hera Site Monitor"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:52
+msgid "Email sending seen by Hera Site Monitor"
+msgstr ""
+
+#. translators: %s: number of fatal errors.
+#: includes/class-hsmon-site-health.php:72
+#, php-format
+msgid "%s PHP fatal error happened on this site in the last 7 days"
+msgid_plural "%s different PHP fatal errors happened on this site in the last 7 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-site-health.php:73
+msgid "A fatal error stops the request it happens on: a page shows \"There has been a critical error on this website\" or a blank page, and a scheduled task or a background request stops. The Site Monitor screen says which."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:80
+msgid "No open PHP fatal error from the last 7 days"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:81
+msgid "Hera Site Monitor records PHP fatal errors on every page load, including pages only your visitors see."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:99
+msgid "The page checks are not scheduled"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:100
+msgid "Deactivate and activate Hera Site Monitor to schedule them again."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:104
+msgid "No page check has run since Hera Site Monitor was activated, although the first one was due well over an hour ago and the site was visited since. WordPress runs its scheduled tasks (WP-Cron) when someone visits the site, and the checks wait for them."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:106
+msgid "WP-Cron is switched off in wp-config.php, so a task on the server has to run WordPress's scheduled tasks."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:108
+msgid "The page checks have not started"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:113
+msgid "The page checks start within minutes"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:114
+msgid "A few minutes after activation, Hera Site Monitor requests your pages as a logged-out visitor, then their own stylesheets and scripts, and looks for signs that a page is broken. It does so again every hour."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:137
+msgid "A page of this site looks broken"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:146
+msgid "The page checks found a problem"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:155
+msgid "Some pages could not be checked"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:156
+msgid "The site could not load these pages the way a visitor gets them, so they were not checked. Each one says why: often the host, a firewall, a security plugin or a password stopped the site from loading its own pages."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:164
+msgid "The page checks are late"
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 hours".
+#: includes/class-hsmon-site-health.php:166
+#, php-format
+msgid "The last page check ran %s ago, although it should run every hour. WordPress runs scheduled tasks when someone visits the site, so on a quiet site, or when WP-Cron is switched off without a server task in its place, the checks fall behind."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:173
+msgid "The checked pages look fine"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: includes/class-hsmon-site-health.php:175
+#, php-format
+msgid "%s page was checked within the last hours and nothing was wrong."
+msgid_plural "%s pages were checked within the last hours and nothing was wrong."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hsmon-site-health.php:191
+msgid "WordPress could not send some emails in the last 7 days"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:192
+msgid "Order emails, password resets and notifications from this site may not arrive. Many hosts need an SMTP plugin or service for WordPress to send email reliably. The error is listed on the Site Monitor screen."
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:199
+msgid "No failed email in the last 7 days"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:200
+msgid "Hera Site Monitor notes every email WordPress fails to send."
+msgstr ""
+
+#. translators: %s: the error message of the mail library.
+#: includes/class-hsmon-site-health.php:222
+#, php-format
+msgid "WordPress could not send an email: %s"
+msgstr ""
+
+#: includes/class-hsmon-site-health.php:252
+msgid "Open the Site Monitor screen"
+msgstr ""
+
+#. translators: 1: number of failed orders, 2: the usual number per hour.
+#: includes/class-hsmon-woocommerce.php:157
+#, php-format
+msgid "%1$s order failed in the last hour, against about %2$s an hour usually. A payment method may have stopped working, or someone may be testing stolen cards on your checkout."
+msgid_plural "%1$s orders failed in the last hour, against about %2$s an hour usually. A payment method may have stopped working, or someone may be testing stolen cards on your checkout."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of hours, 2: the usual number of orders in those hours.
+#: includes/class-hsmon-woocommerce.php:199
+#, php-format
+msgid "No order came in during the last %1$d hours, while these hours usually bring about %2$s. Check that the checkout and the payment methods work."
+msgstr ""
+
+#: includes/class-hsmon-woocommerce.php:279
+msgid "The cart page no longer shows WooCommerce's cart. A theme, page builder or plugin change may have removed it, and customers may not be able to reach the checkout without it."
+msgstr ""
